@@ -1,0 +1,66 @@
+# Daily YouTube research collection, run by GitHub while the desktop is off.
+# Read-only: it calls the YouTube Data API with an API key and commits the
+# results to inbox/<date>/. It never uploads or publishes anything.
+#
+# Needs one repository secret: YOUTUBE_API_KEY (Settings > Secrets and variables > Actions).
+name: daily-research
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST  collect
+    - cron: "0 2 * * *"    # 07:30 IST  second snapshot for velocity
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "collect or snapshot"
+        required: true
+        default: collect
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e .
+      - name: Pick step
+        id: step
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "step=${{ inputs.step }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "0 2 * * *" ]; then
+            echo "step=snapshot" >> "$GITHUB_OUTPUT"
+          else
+            echo "step=collect" >> "$GITHUB_OUTPUT"
+          fi
+          echo "day=$(TZ=Asia/Kolkata date +%F)" >> "$GITHUB_OUTPUT"
+      - name: Run
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          f="inbox/${{ steps.step.outputs.day }}/research.json"
+          if [ "${{ steps.step.outputs.step }}" = "collect" ]; then
+            python -m studio.research.run collect --out "$f" --ledger inbox/.quota_ledger.json
+          elif [ -f "$f" ]; then
+            python -m studio.research.run snapshot --research "$f" --ledger inbox/.quota_ledger.json
+          else
+            echo "no research file for today; nothing to snapshot"
+          fi
+      - name: Commit
+        run: |
+          git config user.name "kaarobarnama-research-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add inbox
+          git diff --cached --quiet || git commit -m "research: ${{ steps.step.outputs.step }} ${{ steps.step.outputs.day }}"
+          git pull --rebase && git push
