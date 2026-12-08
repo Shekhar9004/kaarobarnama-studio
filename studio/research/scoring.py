@@ -26,10 +26,12 @@ WEIGHTS: dict[str, float] = {
 }
 ACCUMULATED_AGE_DAYS = 30
 ACCUMULATED_CAP = 40.0
-# Views per hour per 1,000 subscribers that maps to a full velocity score.
-VELOCITY_FULL_SCALE = 50.0
-# Without a subscriber count, absolute views per hour that maps to full score.
-VELOCITY_FULL_SCALE_ABS = 20_000.0
+# Velocity blends absolute speed with speed relative to audience size, so a
+# small channel's breakout counts but a 14-view video on a 1-subscriber
+# channel does not. Calibrated on the first real run (8 Dec 2026).
+VELOCITY_FULL_SCALE = 1_000.0       # views/hour per 1,000 subscribers
+VELOCITY_FULL_SCALE_ABS = 20_000.0  # views/hour
+MIN_VIEWS_FOR_FULL_VELOCITY = 5_000
 
 
 @dataclass
@@ -80,12 +82,15 @@ def velocity(published_at: Optional[datetime], snaps: list[Snap], subscribers: O
         return None, detail, False
     accumulated = age_h / 24 > ACCUMULATED_AGE_DAYS or (
         recent is not None and lifetime and recent < 0.1 * lifetime)
+    absolute = _log_scale(vph, VELOCITY_FULL_SCALE_ABS)
     if subscribers:
         rel = vph / (subscribers / 1000.0)
         detail["per_1k_subs"] = rel
-        score = _log_scale(rel, VELOCITY_FULL_SCALE)
+        score = 0.5 * absolute + 0.5 * _log_scale(rel, VELOCITY_FULL_SCALE)
     else:
-        score = _log_scale(vph, VELOCITY_FULL_SCALE_ABS)
+        score = absolute
+    # Too few views to call anything a trend.
+    score *= min(1.0, snaps[-1].views / MIN_VIEWS_FOR_FULL_VELOCITY)
     return score, detail, bool(accumulated)
 
 
