@@ -1,0 +1,118 @@
+{
+  "project_slug": "2026-12-08-indian-banknotes-are-made-of-cotton",
+  "topic": "Indian banknotes are made of cotton",
+  "rank": 4,
+  "title_hi": "आपकी जेब का नोट कागज़ नहीं, कपास है",
+  "text_hi": "आपकी जेब में जो नोट है… वो कागज़ का बना ही नहीं है। RBI ख़ुद बताता है — नोट छापने का कागज़ सौ प्रतिशत कपास से बनता है। और पूरे देश के नोट सिर्फ़ चार प्रेस में छपते हैं — नासिक, देवास, मैसूरु और सालबोनी। दो हज़ार चौबीस-पच्चीस में नोट छापने का ख़र्च — छह हज़ार तीन सौ बहत्तर करोड़ रुपये। उसी साल करीब दो हज़ार तीन सौ अस्सी करोड़ पुराने नोट नष्ट किए गए। इसीलिए अब RBI प्लास्टिक नोट पर विचार कर रहा है — दुनिया के साठ से ज़्यादा देश इन्हें पहले ही अपना चुके हैं। जिसे हम कागज़ कहते हैं, वो असल में कपड़ा है… और शायद जल्द प्लास्टिक बन जाए।",
+  "word_count": 114,
+  "est_duration_seconds": 48,
+  "claims": [
+    {
+      "sentence": "RBI के मुताबिक़ भारत में नोट छापने का कागज़ सौ प्रतिशत कपास से बनता है।",
+      "source_url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136"
+    },
+    {
+      "sentence": "नोट सिर्फ़ चार प्रेस में छपते हैं — नासिक, देवास, मैसूरु और सालबोनी।",
+      "source_url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136"
+    },
+    {
+      "sentence": "दो हज़ार चौबीस-पच्चीस में नोट छापने पर छह हज़ार तीन सौ बहत्तर करोड़ रुपये ख़र्च हुए, जो पिछले साल पाँच हज़ार एक सौ एक करोड़ थे।",
+      "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+    },
+    {
+      "sentence": "उसी साल लगभग दो हज़ार तीन सौ अस्सी करोड़ गंदे-पुराने नोट नष्ट किए गए।",
+      "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+    },
+    {
+      "sentence": "मई दो हज़ार छब्बीस की रिपोर्ट के मुताबिक़ RBI प्लास्टिक यानी polymer नोट लाने की योजना बना रहा है; साठ से ज़्यादा देश इन्हें इस्तेमाल करते हैं।",
+      "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "narration": "आपकी जेब में जो नोट है… वो कागज़ का बना ही नहीं है।",
+      "tone": "चौंकाने वाला",
+      "speed": "धीमी",
+      "pauses": "'नोट है' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "नोट का कोना ज़ूम होकर रेशे दिखते हैं (असली नोट डिज़ाइन नहीं)",
+      "image_prompt": "extreme macro of cotton fibres woven like fabric, no currency design, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "कागज़ नहीं?",
+      "music_mood": "mystery",
+      "sfx": "कपड़े की सरसराहट"
+    },
+    {
+      "number": 2,
+      "start_seconds": 4,
+      "narration": "RBI ख़ुद बताता है — नोट छापने का कागज़ सौ प्रतिशत कपास से बनता है।",
+      "tone": "तथ्य",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "RBI = आर-बी-आई",
+      "visual": "कपास का पौधा → कागज़ की शीट",
+      "image_prompt": "cotton boll transforming into a blank security paper sheet, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "100% कपास",
+      "music_mood": "corporate beat",
+      "sfx": "pop"
+    },
+    {
+      "number": 3,
+      "start_seconds": 11,
+      "narration": "और पूरे देश के नोट सिर्फ़ चार प्रेस में छपते हैं — नासिक, देवास, मैसूरु और सालबोनी।",
+      "tone": "जानकारी",
+      "speed": "सामान्य",
+      "pauses": "हर शहर के बाद हल्का रुकें",
+      "pronunciation": "सालबोनी",
+      "visual": "भारत के नक्शे पर चार बिंदु",
+      "image_prompt": "outline map of India with four glowing dots, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "सिर्फ़ 4 प्रेस",
+      "music_mood": "pulse",
+      "sfx": "चार टिक"
+    },
+    {
+      "number": 4,
+      "start_seconds": 19,
+      "narration": "दो हज़ार चौबीस-पच्चीस में नोट छापने का ख़र्च — छह हज़ार तीन सौ बहत्तर करोड़ रुपये। उसी साल करीब दो हज़ार तीन सौ अस्सी करोड़ पुराने नोट नष्ट किए गए।",
+      "tone": "ज़ोर",
+      "speed": "थोड़ी धीमी",
+      "pauses": "संख्याओं के बीच रुकें",
+      "pronunciation": "—",
+      "visual": "छपाई मशीन और दूसरी ओर कतरन का ढेर",
+      "image_prompt": "printing press on one side, a pile of shredded fibres on the other, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹6,372.8 करोड़ | 23.8 अरब नोट नष्ट",
+      "music_mood": "build-up",
+      "sfx": "मशीन की आवाज़"
+    },
+    {
+      "number": 5,
+      "start_seconds": 31,
+      "narration": "इसीलिए अब RBI प्लास्टिक नोट पर विचार कर रहा है — दुनिया के साठ से ज़्यादा देश इन्हें पहले ही अपना चुके हैं।",
+      "tone": "आगे की ओर",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "polymer = पॉलिमर",
+      "visual": "पारदर्शी खिड़की वाला काल्पनिक नोट",
+      "image_prompt": "a fictional transparent polymer note with a clear window, no real design, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "60+ देश: प्लास्टिक नोट",
+      "music_mood": "uplift",
+      "sfx": "whoosh"
+    },
+    {
+      "number": 6,
+      "start_seconds": 38,
+      "narration": "जिसे हम कागज़ कहते हैं, वो असल में कपड़ा है… और शायद जल्द प्लास्टिक बन जाए।",
+      "tone": "निष्कर्ष",
+      "speed": "धीमी",
+      "pauses": "'कपड़ा है' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "कपास, फिर प्लास्टिक शीट",
+      "image_prompt": "cotton fibre morphing into a clear plastic sheet, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "कागज़ → कपड़ा → प्लास्टिक?",
+      "music_mood": "resolve",
+      "sfx": "soft hit"
+    }
+  ],
+  "visual_rules": "Original graphics or AI images only; no other creators' footage, no real logos, no realistic depictions of real people."
+}

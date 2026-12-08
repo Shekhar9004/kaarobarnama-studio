@@ -1,0 +1,122 @@
+{
+  "project_slug": "2026-12-08-amul-and-the-farmer-s-share-of-your-rupee",
+  "topic": "Amul and the farmer's share of your rupee",
+  "rank": 3,
+  "title_hi": "अमूल के ₹100 में से किसान को कितना मिलता है?",
+  "text_hi": "आप अमूल के दूध पर सौ रुपये खर्च करते हैं… किसान तक कितने पहुँचते हैं? अमूल के COO जयेन मेहता के मुताबिक़ — अस्सी से पचासी रुपये। ये अमूल का अपना दावा है, जिसका स्वतंत्र ऑडिट नहीं हुआ। और बाकी दुनिया में? उनके मुताबिक़ किसान को सिर्फ़ लगभग एक-तिहाई मिलता है। फ़र्क़ क्यों? क्योंकि अमूल में किसान ही मालिक हैं — दूध उत्पादन, प्रोसेसिंग और मार्केटिंग, तीनों के। छत्तीस लाख से ज़्यादा किसान, अठारह हज़ार से ज़्यादा गाँव समितियाँ, और दो हज़ार पच्चीस-छब्बीस में एक लाख करोड़ रुपये से ऊपर का कारोबार। अमूल का असली राज़ ब्रांड नहीं… मालिकाना हक़ है।",
+  "word_count": 101,
+  "est_duration_seconds": 42,
+  "claims": [
+    {
+      "sentence": "अमूल के COO जयेन मेहता ने कहा कि भारत में डेयरी किसानों को ग्राहक के रुपये का लगभग अस्सी से पचासी प्रतिशत मिलता है।",
+      "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+    },
+    {
+      "sentence": "ये आँकड़ा अमूल का अपना है और स्वतंत्र रूप से ऑडिट नहीं हुआ है।",
+      "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+    },
+    {
+      "sentence": "मेहता के मुताबिक़ बाकी जगह किसान तक सिर्फ़ लगभग एक-तिहाई पहुँचता है।",
+      "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+    },
+    {
+      "sentence": "अमूल में किसान उत्पादन, प्रोसेसिंग और मार्केटिंग — तीनों स्तरों के मालिक हैं।",
+      "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+    },
+    {
+      "sentence": "लगभग छत्तीस लाख चालीस हज़ार किसान अठारह हज़ार से ज़्यादा गाँव समितियों से जुड़े हैं।",
+      "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+    },
+    {
+      "sentence": "दो हज़ार पच्चीस-छब्बीस में अमूल ब्रांड का कारोबार एक लाख करोड़ रुपये पार कर गया।",
+      "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "narration": "आप अमूल के दूध पर सौ रुपये खर्च करते हैं… किसान तक कितने पहुँचते हैं?",
+      "tone": "सवाल वाला",
+      "speed": "धीमी",
+      "pauses": "सवाल के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "दूध का पैकेट (बिना ब्रांड) और ₹100 का नोट",
+      "image_prompt": "an unbranded milk pouch beside a 100 rupee coin stack, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹100 में किसान का हिस्सा?",
+      "music_mood": "धीमा suspense",
+      "sfx": "दूध डालने की आवाज़"
+    },
+    {
+      "number": 2,
+      "start_seconds": 4,
+      "narration": "अमूल के COO जयेन मेहता के मुताबिक़ — अस्सी से पचासी रुपये। ये अमूल का अपना दावा है, जिसका स्वतंत्र ऑडिट नहीं हुआ।",
+      "tone": "तथ्य, संतुलित",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "COO = सी-ओ-ओ; जयेन",
+      "visual": "सिक्कों का बड़ा हिस्सा किसान की ओर जाता",
+      "image_prompt": "coins flowing mostly toward a stylised farmer silhouette, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹80-85 (अमूल का दावा)",
+      "music_mood": "corporate beat",
+      "sfx": "सिक्के"
+    },
+    {
+      "number": 3,
+      "start_seconds": 14,
+      "narration": "और बाकी दुनिया में? उनके मुताबिक़ किसान को सिर्फ़ लगभग एक-तिहाई मिलता है।",
+      "tone": "तुलना",
+      "speed": "सामान्य",
+      "pauses": "'बाकी दुनिया में?' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "दो पाई चार्ट: बड़ा बनाम एक-तिहाई",
+      "image_prompt": "two pie charts side by side, one mostly filled, one one-third filled, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "बाकी जगह ≈ 1/3",
+      "music_mood": "tension",
+      "sfx": "whoosh"
+    },
+    {
+      "number": 4,
+      "start_seconds": 22,
+      "narration": "फ़र्क़ क्यों? क्योंकि अमूल में किसान ही मालिक हैं — दूध उत्पादन, प्रोसेसिंग और मार्केटिंग, तीनों के।",
+      "tone": "खुलासा",
+      "speed": "थोड़ी धीमी",
+      "pauses": "'किसान ही मालिक हैं' पर ज़ोर",
+      "pronunciation": "—",
+      "visual": "तीन सीढ़ियाँ: गाय, फ़ैक्ट्री, दुकान — सब पर किसान",
+      "image_prompt": "three stacked tiers: cow shed, processing plant, shop, all owned by a farmer figure, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "किसान = मालिक",
+      "music_mood": "build-up",
+      "sfx": "—"
+    },
+    {
+      "number": 5,
+      "start_seconds": 33,
+      "narration": "छत्तीस लाख से ज़्यादा किसान, अठारह हज़ार से ज़्यादा गाँव समितियाँ, और दो हज़ार पच्चीस-छब्बीस में एक लाख करोड़ रुपये से ऊपर का कारोबार।",
+      "tone": "बड़ा पैमाना",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "—",
+      "visual": "गुजरात के नक्शे पर हज़ारों बिंदु",
+      "image_prompt": "map outline with thousands of glowing village dots, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "36 लाख+ किसान | ₹1 लाख करोड़+",
+      "music_mood": "uplift",
+      "sfx": "—"
+    },
+    {
+      "number": 6,
+      "start_seconds": 43,
+      "narration": "अमूल का असली राज़ ब्रांड नहीं… मालिकाना हक़ है।",
+      "tone": "निष्कर्ष",
+      "speed": "धीमी",
+      "pauses": "'ब्रांड नहीं' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "किसान के हाथ में चाबी",
+      "image_prompt": "a farmer's hand holding a key, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "राज़: मालिकाना हक़",
+      "music_mood": "resolve",
+      "sfx": "soft hit"
+    }
+  ],
+  "visual_rules": "Original graphics or AI images only; no other creators' footage, no real logos, no realistic depictions of real people."
+}

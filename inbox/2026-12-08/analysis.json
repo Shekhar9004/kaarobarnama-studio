@@ -1,0 +1,761 @@
+{
+  "run_date": "2026-12-08",
+  "note": "Only one snapshot was available today (no 07:30 second snapshot in research.json), so velocity is lifetime views per hour; analysis based on title and stats only.",
+  "patterns": [
+    "Unit-economics paradox ('₹X price, yet lakhs/crores profit') is the dominant breakout format, often on channels with under 15k subscribers.",
+    "Rise-and-fall of familiar Indian brands and rivalry framing (Ambani, Maruti, Toyota) also breaks out.",
+    "Saturated subjects (Nokia, Kodak, Kingfisher, Tata Nano, Micromax) all sit under 2,000 views in this set: avoid."
+  ],
+  "videos": [
+    {
+      "rank": 1,
+      "url": "https://www.youtube.com/watch?v=yK5qzWIINs8",
+      "title": "₹180 में Unlimited Chicken Thali 😱 फिर भी मालिक की कमाई लाखों में कैसे? | Business Case Study",
+      "creator": "BizLeak",
+      "platform": "youtube",
+      "published_at": "2026-11-29T11:12:54Z",
+      "stats": {
+        "views": 2275109,
+        "likes": 11774,
+        "comments": 385,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 12000
+      },
+      "analysis": {
+        "hook": "Price shock + contradiction: '₹180 unlimited thali' yet owner earns lakhs",
+        "first_3s": "Absurdly low price shown against the word 'लाखों'",
+        "curiosity_gap": "How can unlimited food at ₹180 be profitable?",
+        "structure": "Case-study: price → hidden cost levers → owner profit",
+        "emotions": "Surprise, envy",
+        "payoff": "Reveal of the unit-economics trick",
+        "why_spreading": "Relatable everyday purchase + money reveal; 2.27M views in 8.8 days on a 12k-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 2,
+      "url": "https://www.youtube.com/watch?v=C6Hn2SUDH-o",
+      "title": "शहरो में खाली प्लॉट खरीदकर छोड देने वाले लोग पैसा कैसे बनाते है? Plot Investment Business Case Study",
+      "creator": "Finance Biopic",
+      "platform": "youtube",
+      "published_at": "2026-11-29T09:31:36Z",
+      "stats": {
+        "views": 1223289,
+        "likes": 3735,
+        "comments": 73,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2660
+      },
+      "analysis": {
+        "hook": "Everyday sight (empty city plots) turned into a money question",
+        "first_3s": "Image of an empty plot in a city",
+        "curiosity_gap": "Why do people leave plots empty and still get rich?",
+        "structure": "Explainer: observation → mechanism → numbers",
+        "emotions": "Curiosity, aspiration",
+        "payoff": "Land appreciation logic",
+        "why_spreading": "Personal-finance aspiration; 1.22M views in 8.8 days, 2.7k-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 3,
+      "url": "https://www.youtube.com/watch?v=tTuQeXeMbug",
+      "title": "A Poor Boy's Revenge on Mukesh Ambani | JIO vs AIRTEL story  | Business CASE STUDY | ANIMONEY |",
+      "creator": "AniMoney",
+      "platform": "youtube",
+      "published_at": "2026-12-03T12:57:18Z",
+      "stats": {
+        "views": 971692,
+        "likes": 2673,
+        "comments": 147,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 12700
+      },
+      "analysis": {
+        "hook": "David vs Goliath framing: 'A poor boy's revenge on Mukesh Ambani'",
+        "first_3s": "Named billionaire + revenge",
+        "curiosity_gap": "Who is the boy and how did he hit back?",
+        "structure": "Animated rivalry story",
+        "emotions": "Underdog thrill",
+        "payoff": "Telecom war outcome",
+        "why_spreading": "Famous names + rivalry; 971k views in 4.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 4,
+      "url": "https://www.youtube.com/watch?v=2D0tG_REgBM",
+      "title": "केवल वाला कैसे बर्बाद हुआ? Business case study",
+      "creator": "Hindi Case Study\n\n",
+      "platform": "youtube",
+      "published_at": "2026-11-28T15:05:05Z",
+      "stats": {
+        "views": 760893,
+        "likes": 3192,
+        "comments": 483,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2490
+      },
+      "analysis": {
+        "hook": "Fall of a familiar business ('केवल वाला')",
+        "first_3s": "Question 'कैसे बर्बाद हुआ?'",
+        "curiosity_gap": "What killed it?",
+        "structure": "Rise → disruption → fall",
+        "emotions": "Nostalgia, loss",
+        "payoff": "Cause of decline",
+        "why_spreading": "Nostalgic local business + collapse; 761k views in 9.6 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 5,
+      "url": "https://www.youtube.com/watch?v=lScH1VgW0AY",
+      "title": "₹1 लाख  की Bike बेचकर कितना कमाता है शोरूम मालिक? Bike Showroom Business in India",
+      "creator": "Mr Fin Explainer",
+      "platform": "youtube",
+      "published_at": "2026-11-29T13:35:28Z",
+      "stats": {
+        "views": 807714,
+        "likes": null,
+        "comments": 127,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 4380
+      },
+      "analysis": {
+        "hook": "Margin reveal on a ₹1 lakh purchase",
+        "first_3s": "Bike price on screen",
+        "curiosity_gap": "How much does the showroom actually keep?",
+        "structure": "Price breakdown",
+        "emotions": "Surprise",
+        "payoff": "Dealer margin number",
+        "why_spreading": "Everyone has bought/wants a bike; 808k views in 8.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 6,
+      "url": "https://www.youtube.com/watch?v=iDJv_MQnddg",
+      "title": "300 दिन बंद, फिर भी करोड़ों? Marriage Hall Business Reality",
+      "creator": "FocusMint",
+      "platform": "youtube",
+      "published_at": "2026-11-28T05:49:22Z",
+      "stats": {
+        "views": 603406,
+        "likes": 1827,
+        "comments": 47,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2470
+      },
+      "analysis": {
+        "hook": "Contradiction: closed 300 days, still crores",
+        "first_3s": "'300 दिन बंद'",
+        "curiosity_gap": "How does an idle hall make money?",
+        "structure": "Paradox → seasonality → economics",
+        "emotions": "Surprise",
+        "payoff": "Wedding-season maths",
+        "why_spreading": "Paradox headline; 603k views in 10 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 7,
+      "url": "https://www.youtube.com/watch?v=EAhvDTZoUdk",
+      "title": "Toyota लो या Maruti, फायदा Maruti का! 🤯 | Same Car Double Game",
+      "creator": "Charchit Pathak Finance",
+      "platform": "youtube",
+      "published_at": "2026-11-29T12:10:21Z",
+      "stats": {
+        "views": 565916,
+        "likes": 1141,
+        "comments": 31,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2850
+      },
+      "analysis": {
+        "hook": "Same car sold by two brands, one wins",
+        "first_3s": "Two logos, one car",
+        "curiosity_gap": "Who profits from badge sharing?",
+        "structure": "Comparison explainer",
+        "emotions": "Smart-consumer feeling",
+        "payoff": "Maruti's side of the deal",
+        "why_spreading": "Car buyers' interest; 566k views in 8.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 8,
+      "url": "https://www.youtube.com/watch?v=P1z_z9Uj3aM",
+      "title": "₹12 की रद्दी और कबाड़ बेचकर करोड़ों कैसे कमाते हैं? 💰 | Scrap Business Economics Hindi",
+      "creator": "Ani Profit",
+      "platform": "youtube",
+      "published_at": "2026-11-29T13:00:34Z",
+      "stats": {
+        "views": 317011,
+        "likes": null,
+        "comments": 70,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 1080
+      },
+      "analysis": {
+        "hook": "₹12 scrap to crores",
+        "first_3s": "Price of raddi",
+        "curiosity_gap": "How does scrap become a big business?",
+        "structure": "Value chain walk-through",
+        "emotions": "Surprise",
+        "payoff": "Recycling margins",
+        "why_spreading": "Hidden industry; 317k views in 8.7 days on 1k-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 9,
+      "url": "https://www.youtube.com/shorts/HZXZBvvvggQ",
+      "title": "| Bindu Jeera Success Story |ऑटो चलाने वाले ने खड़ी की 800 करोड़ की कंपनी #business #businessideas",
+      "creator": "lets simplify ",
+      "platform": "youtube_shorts",
+      "published_at": "2026-11-27T14:00:29Z",
+      "stats": {
+        "views": 861644,
+        "likes": 15045,
+        "comments": 31,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 7150
+      },
+      "analysis": {
+        "hook": "Auto driver to ₹800 crore company",
+        "first_3s": "Rags-to-riches number",
+        "curiosity_gap": "How did he do it?",
+        "structure": "Founder short story",
+        "emotions": "Inspiration",
+        "payoff": "Brand built from scratch",
+        "why_spreading": "Indian founder story, Short format; 862k views in 10.6 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 10,
+      "url": "https://www.youtube.com/watch?v=979hzT5fiYU",
+      "title": "छोटी सी Punch ने तोड़ा Maruti का 40 साल का रिकॉर्ड! | Business Case Study",
+      "creator": "Charchit Pathak Finance",
+      "platform": "youtube",
+      "published_at": "2026-11-26T04:44:48Z",
+      "stats": {
+        "views": 547731,
+        "likes": 1906,
+        "comments": 275,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2850
+      },
+      "analysis": {
+        "hook": "Small car breaks 40-year record",
+        "first_3s": "Record broken claim",
+        "curiosity_gap": "How did a small SUV beat Maruti's streak?",
+        "structure": "Record → reasons → impact",
+        "emotions": "Surprise, pride",
+        "payoff": "Sales record context",
+        "why_spreading": "Auto rivalry; 548k views in 12 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 11,
+      "url": "https://www.youtube.com/watch?v=mgexIS0nBCM",
+      "title": "The Dark Reality Of Starting A Restaurant In Gurugram: The Tuesday Secret",
+      "creator": "Vikram Presence Hindi",
+      "platform": "youtube",
+      "published_at": "2026-11-28T20:12:08Z",
+      "stats": {
+        "views": 220576,
+        "likes": 791,
+        "comments": 76,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 468
+      },
+      "analysis": {
+        "hook": "'Dark reality' of restaurants + secret",
+        "first_3s": "'Tuesday Secret'",
+        "curiosity_gap": "What is the Tuesday secret?",
+        "structure": "Insider exposé",
+        "emotions": "Curiosity, caution",
+        "payoff": "Restaurant economics",
+        "why_spreading": "Insider secret framing; 221k views in 9.4 days on 468-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 12,
+      "url": "https://www.youtube.com/shorts/ejHpUgGuRC4",
+      "title": "This Bihari Genius Made Crores In London 💸🇬🇧",
+      "creator": "Lucky Rathod",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-04T01:30:27Z",
+      "stats": {
+        "views": 268518,
+        "likes": null,
+        "comments": 22,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 8330
+      },
+      "analysis": {
+        "hook": "Regional pride: Bihari genius makes crores in London",
+        "first_3s": "Origin + foreign success",
+        "curiosity_gap": "Who and how?",
+        "structure": "Short founder profile",
+        "emotions": "Pride",
+        "payoff": "Business revealed",
+        "why_spreading": "Regional identity; 269k views in 4.2 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 13,
+      "url": "https://www.youtube.com/watch?v=i-IlrPRM3C8",
+      "title": "Ambani का Masterplan या सबसे बड़ी गलती? Parle-G vs Reliance 🤯",
+      "creator": "Charchit Pathak Finance",
+      "platform": "youtube",
+      "published_at": "2026-11-28T06:07:16Z",
+      "stats": {
+        "views": 323735,
+        "likes": 929,
+        "comments": 88,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2850
+      },
+      "analysis": {
+        "hook": "Masterplan or mistake: Parle-G vs Reliance",
+        "first_3s": "Two iconic brands collide",
+        "curiosity_gap": "Who wins the biscuit/FMCG battle?",
+        "structure": "Debate framing",
+        "emotions": "Suspense",
+        "payoff": "Strategy verdict",
+        "why_spreading": "Iconic brand + Ambani; 324k views in 10 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 14,
+      "url": "https://www.youtube.com/watch?v=r0dXMd8bbyI",
+      "title": "मेट्रो बिजनेस में इतना घाटा क्यों होता है? | Underground Metro Business Story",
+      "creator": "CropHead Tales",
+      "platform": "youtube",
+      "published_at": "2026-12-05T11:29:27Z",
+      "stats": {
+        "views": 62989,
+        "likes": null,
+        "comments": 13,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 2390
+      },
+      "analysis": {
+        "hook": "Why metros lose money",
+        "first_3s": "Underground metro visual",
+        "curiosity_gap": "Why does a packed metro still lose money?",
+        "structure": "Infrastructure economics",
+        "emotions": "Surprise",
+        "payoff": "Cost vs fare logic",
+        "why_spreading": "Infrastructure money angle; 63k views in 2.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 15,
+      "url": "https://www.youtube.com/shorts/ThsnyRyWcrk",
+      "title": "₹50 Unlimited Thali से ₹90,000/महीना कैसे? 🍛🤯 | Dhaba Business Case Study",
+      "creator": "Dhandha Atlas\n\n",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-01T08:08:45Z",
+      "stats": {
+        "views": 32442,
+        "likes": 709,
+        "comments": 6,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 190
+      },
+      "analysis": {
+        "hook": "₹50 unlimited thali to ₹90,000/month",
+        "first_3s": "Price vs monthly income",
+        "curiosity_gap": "How is the maths possible?",
+        "structure": "Animated case study short",
+        "emotions": "Surprise",
+        "payoff": "Profit breakdown",
+        "why_spreading": "Cheap-price paradox; 32k views in 6.9 days on 190-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 16,
+      "url": "https://www.youtube.com/watch?v=WuATiy1zDxA",
+      "title": "The Rise and Fall of Barbeque Nation : What Really Happened | Business Case Study",
+      "creator": "Garvit Goyal",
+      "platform": "youtube",
+      "published_at": "2026-11-24T06:56:33Z",
+      "stats": {
+        "views": 1013785,
+        "likes": 3669,
+        "comments": 217,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 25100
+      },
+      "analysis": {
+        "hook": "Rise and fall of Barbeque Nation",
+        "first_3s": "Famous brand + fall",
+        "curiosity_gap": "What really happened?",
+        "structure": "Rise → fall timeline",
+        "emotions": "Nostalgia, shock",
+        "payoff": "Causes of decline",
+        "why_spreading": "Known brand decline; 1.01M views in 13.9 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 17,
+      "url": "https://www.youtube.com/shorts/eXbinbzlvIA",
+      "title": "Somali Pirates Ko Is Japanese Boss Ne Job Kyu Di? 🚢 #Ravate",
+      "creator": "Ravate",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-06T07:30:17Z",
+      "stats": {
+        "views": 142552,
+        "likes": 5900,
+        "comments": 74,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 27900
+      },
+      "analysis": {
+        "hook": "Japanese boss hires Somali pirates",
+        "first_3s": "Absurd premise",
+        "curiosity_gap": "Why would a businessman hire pirates?",
+        "structure": "Unusual true-story short",
+        "emotions": "Shock, amusement",
+        "payoff": "The motive",
+        "why_spreading": "Bizarre real-world twist; 143k views in 1.9 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 18,
+      "url": "https://www.youtube.com/watch?v=ORNLvLJT1WU",
+      "title": "BISLERI vs FSSAI | Is the Water Safe? Bisleri Controversy Explained | BISLERI CASE STUDY | ANIMONEY",
+      "creator": "AniMoney",
+      "platform": "youtube",
+      "published_at": "2026-11-24T12:33:22Z",
+      "stats": {
+        "views": 603928,
+        "likes": 814,
+        "comments": 66,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 12700
+      },
+      "analysis": {
+        "hook": "Bisleri vs FSSAI: is the water safe?",
+        "first_3s": "Safety question on a daily product",
+        "curiosity_gap": "Is my bottled water safe?",
+        "structure": "Controversy explainer",
+        "emotions": "Fear, curiosity",
+        "payoff": "Verdict",
+        "why_spreading": "Consumer safety; 604k views in 13.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 19,
+      "url": "https://www.youtube.com/shorts/CeI-8gPprWo",
+      "title": "Jumbo King Success Story 🍔 Station ke Vada Pav ko Brand Bana Diya | Vada Pav Business ki Kahani",
+      "creator": "Dhandology",
+      "platform": "youtube_shorts",
+      "published_at": "2026-11-25T01:15:12Z",
+      "stats": {
+        "views": 30133,
+        "likes": 387,
+        "comments": 0,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 102
+      },
+      "analysis": {
+        "hook": "Station vada pav turned into a brand",
+        "first_3s": "Street food to brand",
+        "curiosity_gap": "How did a vada pav become a chain?",
+        "structure": "Founder short",
+        "emotions": "Pride",
+        "payoff": "Brand-building trick",
+        "why_spreading": "Street food + brand; 30k views in 13 days on 102-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 20,
+      "url": "https://www.youtube.com/shorts/ookzbNdkyCs",
+      "title": "₹1 Mein Full Bike Wash — Par Har Mahine ₹1.9 Lakh Profit Kaise?! 🤯💸",
+      "creator": "Dhandha Atlas\n\n",
+      "platform": "youtube_shorts",
+      "published_at": "2026-11-30T12:35:40Z",
+      "stats": {
+        "views": 24988,
+        "likes": 506,
+        "comments": 5,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 190
+      },
+      "analysis": {
+        "hook": "₹1 bike wash, ₹1.9 lakh monthly profit",
+        "first_3s": "Absurd price",
+        "curiosity_gap": "How does ₹1 make lakhs?",
+        "structure": "Animated case study",
+        "emotions": "Surprise",
+        "payoff": "Upsell mechanism",
+        "why_spreading": "Cheap-price paradox; 25k views in 7.7 days on 190-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 21,
+      "url": "https://www.youtube.com/watch?v=BUcvwBzhA2c",
+      "title": "Who Killed the Maruti Omni? The Dark Reality Behind Its Discontinuation | Case Study",
+      "creator": "Ani Explainer Hindi",
+      "platform": "youtube",
+      "published_at": "2026-11-25T05:15:13Z",
+      "stats": {
+        "views": 348567,
+        "likes": 1174,
+        "comments": 89,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 15100
+      },
+      "analysis": {
+        "hook": "Who killed the Maruti Omni?",
+        "first_3s": "Murder-mystery framing of a car",
+        "curiosity_gap": "Why was it discontinued?",
+        "structure": "Mystery → causes",
+        "emotions": "Nostalgia",
+        "payoff": "Regulation/safety reasons",
+        "why_spreading": "Nostalgic product; 349k views in 13 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 22,
+      "url": "https://www.youtube.com/shorts/6B7XZi9ftME",
+      "title": "Ek Gali, 20 Dukaanein 🏪",
+      "creator": "Business Behind Bars",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-01T04:30:03Z",
+      "stats": {
+        "views": 26806,
+        "likes": null,
+        "comments": 0,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 558
+      },
+      "analysis": {
+        "hook": "One lane, 20 shops",
+        "first_3s": "Visual of crowded lane",
+        "curiosity_gap": "How do 20 identical shops survive?",
+        "structure": "Short explainer",
+        "emotions": "Curiosity",
+        "payoff": "Cluster economics",
+        "why_spreading": "Everyday observation; 27k views in 7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 23,
+      "url": "https://www.youtube.com/watch?v=hy7yVWLWbhU",
+      "title": "How Mahindra Took Toyota's Market With Just ₹550 Crore | Business Case Study",
+      "creator": "HinExp",
+      "platform": "youtube",
+      "published_at": "2026-11-26T15:04:28Z",
+      "stats": {
+        "views": 940996,
+        "likes": 1859,
+        "comments": 54,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 119000
+      },
+      "analysis": {
+        "hook": "Mahindra took Toyota's market with ₹550 crore",
+        "first_3s": "Small budget vs giant",
+        "curiosity_gap": "How?",
+        "structure": "Case study",
+        "emotions": "Underdog pride",
+        "payoff": "Scorpio-type strategy",
+        "why_spreading": "Indian brand beating global one; 941k views in 11.6 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 24,
+      "url": "https://www.youtube.com/shorts/TxH0Tlb5AFk",
+      "title": "₹3 किलो का डिटर्जेंट, साइकिल से बना निरमा साम्राज्य | कर्सनभाई पटेल की कहानी",
+      "creator": "lets simplify ",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-04T14:00:19Z",
+      "stats": {
+        "views": 57430,
+        "likes": 885,
+        "comments": 2,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 7150
+      },
+      "analysis": {
+        "hook": "₹3 detergent on a bicycle to empire",
+        "first_3s": "Bicycle + price",
+        "curiosity_gap": "How did Nirma beat giants?",
+        "structure": "Founder history short",
+        "emotions": "Pride",
+        "payoff": "Empire reveal",
+        "why_spreading": "Classic Indian brand story; 57k views in 3.6 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 25,
+      "url": "https://www.youtube.com/shorts/djR-7p1W4Fw",
+      "title": "Kabadi Business Model & Recycling Industry (₹12 ki raddi se ₹1 Lakh Crore ki industry)",
+      "creator": "Seriously Yadav",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-05T06:54:57Z",
+      "stats": {
+        "views": 12198,
+        "likes": 172,
+        "comments": 1,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 900
+      },
+      "analysis": {
+        "hook": "₹12 raddi to ₹1 lakh crore industry",
+        "first_3s": "Price vs industry size",
+        "curiosity_gap": "Who earns from scrap?",
+        "structure": "Short explainer",
+        "emotions": "Surprise",
+        "payoff": "Industry size",
+        "why_spreading": "Hidden industry; 12k views in 2.9 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 26,
+      "url": "https://www.youtube.com/shorts/9yo5HiFtGrI",
+      "title": "Airlines Are Crying Over This Indian Startup! 😭✈️",
+      "creator": "Lucky Rathod",
+      "platform": "youtube_shorts",
+      "published_at": "2026-11-27T13:11:06Z",
+      "stats": {
+        "views": 100541,
+        "likes": null,
+        "comments": 33,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 8330
+      },
+      "analysis": {
+        "hook": "Airlines are crying over an Indian startup",
+        "first_3s": "Emotional claim",
+        "curiosity_gap": "Which startup and why?",
+        "structure": "Short startup story",
+        "emotions": "Curiosity, pride",
+        "payoff": "Startup's model",
+        "why_spreading": "Startup disrupting incumbents; 101k views in 10.7 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 27,
+      "url": "https://www.youtube.com/shorts/K8ZMBuShXvs",
+      "title": "Ye Company Colors Nahi Banati, Par Crores Kamati Hai! 🎨💰#shorts #HindiFacts #ViralShorts#viraldesai",
+      "creator": "Bizopsy",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-04T08:43:24Z",
+      "stats": {
+        "views": 98099,
+        "likes": 2087,
+        "comments": 26,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 145000
+      },
+      "analysis": {
+        "hook": "Company doesn't make colours but earns crores",
+        "first_3s": "Negation hook",
+        "curiosity_gap": "What does it actually make?",
+        "structure": "Short explainer",
+        "emotions": "Curiosity",
+        "payoff": "Hidden B2B business",
+        "why_spreading": "Counter-intuitive business; 98k views in 3.9 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 28,
+      "url": "https://www.youtube.com/shorts/h06W6oP6jZQ",
+      "title": "How Saregama Made ₹600 Crore From Old Songs! 🤯🎵  #businesscasestudy #indianbusiness #marketing",
+      "creator": "Digital Anuj",
+      "platform": "youtube_shorts",
+      "published_at": "2026-11-27T04:30:39Z",
+      "stats": {
+        "views": 38045,
+        "likes": 1318,
+        "comments": 3,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 4590
+      },
+      "analysis": {
+        "hook": "Saregama made ₹600 crore from old songs",
+        "first_3s": "Old songs + big number",
+        "curiosity_gap": "How do old songs pay?",
+        "structure": "Short case study",
+        "emotions": "Nostalgia, surprise",
+        "payoff": "Catalogue licensing",
+        "why_spreading": "Nostalgia + money; 38k views in 11 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 29,
+      "url": "https://www.youtube.com/shorts/LHtjTcII27k",
+      "title": "Australia Ne Apna Tel Becha, Mehnga Diesel Khareeda 😱 #Ravate",
+      "creator": "Ravate",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-01T02:38:13Z",
+      "stats": {
+        "views": 18697,
+        "likes": 626,
+        "comments": 7,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 27900
+      },
+      "analysis": {
+        "hook": "Australia sold its oil, bought expensive diesel",
+        "first_3s": "Paradox",
+        "curiosity_gap": "Why would a country do that?",
+        "structure": "Short geopolitics-economics",
+        "emotions": "Surprise",
+        "payoff": "Refining economics",
+        "why_spreading": "Paradox headline; 19k views in 7.1 days",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    },
+    {
+      "rank": 30,
+      "url": "https://www.youtube.com/shorts/NKrzn8YuTN0",
+      "title": "How a Tyre Company Created 5 Star Ratings?",
+      "creator": "Live Hindi Facts",
+      "platform": "youtube_shorts",
+      "published_at": "2026-12-06T12:50:22Z",
+      "stats": {
+        "views": 26795,
+        "likes": 720,
+        "comments": 2,
+        "fetched_at": "2026-12-08T05:18:34.259877+00:00",
+        "creator_followers": 1030000
+      },
+      "analysis": {
+        "hook": "Tyre company created 5-star ratings",
+        "first_3s": "Unexpected origin",
+        "curiosity_gap": "How is a tyre maker linked to star ratings?",
+        "structure": "Short trivia story",
+        "emotions": "Surprise",
+        "payoff": "Origin reveal",
+        "why_spreading": "Origin-story trivia; 27k views in 1.7 days on a 1.03M-sub channel",
+        "transcript": "transcript not available; based on title and stats only"
+      }
+    }
+  ]
+}

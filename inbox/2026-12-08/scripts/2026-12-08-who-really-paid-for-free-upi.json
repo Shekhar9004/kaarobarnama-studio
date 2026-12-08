@@ -1,0 +1,122 @@
+{
+  "project_slug": "2026-12-08-who-really-paid-for-free-upi",
+  "topic": "Who really paid for free UPI",
+  "rank": 1,
+  "title_hi": "मुफ़्त UPI का बिल आख़िर कौन भर रहा था?",
+  "text_hi": "जो UPI आपको मुफ़्त लगता था… उसका बिल कोई और भर रहा था। जनवरी दो हज़ार बीस से UPI पर दुकानदार से कोई फ़ीस नहीं ली जाती थी। तो ख़र्च कौन उठाता था? बैंक और fintech कंपनियाँ। और सरकार भी। सिर्फ़ दो हज़ार तेईस-चौबीस में BHIM-UPI को बढ़ावा देने के लिए तीन हज़ार दो सौ अड़सठ करोड़ रुपये दिए गए। अब तस्वीर बदली है। पंद्रह अक्टूबर से दो हज़ार रुपये से बड़े दुकान वाले payment पर ज़ीरो पॉइंट चार प्रतिशत फ़ीस लगती है, ज़्यादा से ज़्यादा तीन सौ रुपये। ये फ़ीस दुकानदार देता है। दोस्त को भेजे पैसे अब भी मुफ़्त हैं, और सरकार का अनुमान है कि लगभग छियानवे प्रतिशत दुकान वाले payment भी मुफ़्त रहेंगे। यानी UPI कभी सच में मुफ़्त था ही नहीं… बस उसका बिल आपकी नज़र से दूर था।",
+  "word_count": 134,
+  "est_duration_seconds": 56,
+  "claims": [
+    {
+      "sentence": "जनवरी दो हज़ार बीस से UPI पर दुकानदार से कोई MDR, यानी कोई फ़ीस, नहीं ली जाती थी।",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874"
+    },
+    {
+      "sentence": "अब तक ये ख़र्च बैंक और fintech कंपनियाँ उठा रही थीं।",
+      "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+    },
+    {
+      "sentence": "दो हज़ार तेईस-चौबीस में सरकार ने BHIM-UPI को बढ़ावा देने के लिए तीन हज़ार दो सौ अड़सठ करोड़ रुपये दिए।",
+      "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874"
+    },
+    {
+      "sentence": "पंद्रह अक्टूबर दो हज़ार छब्बीस से दो हज़ार रुपये से ऊपर के merchant payment पर ज़ीरो पॉइंट चार प्रतिशत फ़ीस लगती है, ज़्यादा से ज़्यादा तीन सौ रुपये।",
+      "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+    },
+    {
+      "sentence": "दोस्त को भेजे पैसे अब भी मुफ़्त हैं।",
+      "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+    },
+    {
+      "sentence": "सरकार के अनुमान से लगभग छियानवे प्रतिशत दुकान वाले payment अब भी मुफ़्त रहेंगे।",
+      "source_url": "https://yourstory.com/2026/09/upis-new-pricing-phase-who-pays-who-benefits"
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "narration": "जो UPI आपको मुफ़्त लगता था… उसका बिल कोई और भर रहा था।",
+      "tone": "राज़ खोलने वाला, धीमा",
+      "speed": "धीमी",
+      "pauses": "'मुफ़्त' के बाद आधा सेकंड",
+      "pronunciation": "UPI = यू-पी-आई",
+      "visual": "फ़ोन से QR स्कैन, ऊपर से एक बिल धीरे से गिरता है",
+      "image_prompt": "hand holding a phone scanning a QR code at a tea stall, a long paper bill floating down from above, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "मुफ़्त UPI का बिल?",
+      "music_mood": "धीमी, रहस्यमय pulse",
+      "sfx": "कागज़ गिरने की आवाज़"
+    },
+    {
+      "number": 2,
+      "start_seconds": 4,
+      "narration": "जनवरी दो हज़ार बीस से UPI पर दुकानदार से कोई फ़ीस नहीं ली जाती थी। तो ख़र्च कौन उठाता था? बैंक और fintech कंपनियाँ।",
+      "tone": "समझाने वाला",
+      "speed": "सामान्य",
+      "pauses": "'कौन उठाता था?' के बाद रुकें",
+      "pronunciation": "fintech = फ़िनटेक",
+      "visual": "कैलेंडर 2020, फिर बैंक भवन और सर्वर रैक की आकृतियाँ",
+      "image_prompt": "calendar page January 2020 turning into abstract bank building and server racks carrying a heavy coin, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "Jan 2020: फ़ीस = 0",
+      "music_mood": "हल्का corporate beat",
+      "sfx": "कैलेंडर पलटने की आवाज़"
+    },
+    {
+      "number": 3,
+      "start_seconds": 14,
+      "narration": "और सरकार भी। सिर्फ़ दो हज़ार तेईस-चौबीस में BHIM-UPI को बढ़ावा देने के लिए तीन हज़ार दो सौ अड़सठ करोड़ रुपये दिए गए।",
+      "tone": "ज़ोर देकर",
+      "speed": "थोड़ी धीमी",
+      "pauses": "संख्या से पहले रुकें",
+      "pronunciation": "BHIM = भीम",
+      "visual": "सिक्कों की बढ़ती बार-ग्राफ़",
+      "image_prompt": "bar chart made of stacked coins rising across three years, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹3,268 करोड़ (FY24)",
+      "music_mood": "build-up",
+      "sfx": "सिक्कों की खनक"
+    },
+    {
+      "number": 4,
+      "start_seconds": 24,
+      "narration": "अब तस्वीर बदली है। पंद्रह अक्टूबर से दो हज़ार रुपये से बड़े दुकान वाले payment पर ज़ीरो पॉइंट चार प्रतिशत फ़ीस लगती है, ज़्यादा से ज़्यादा तीन सौ रुपये। ये फ़ीस दुकानदार देता है।",
+      "tone": "ख़बर वाला",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "0.4% = ज़ीरो पॉइंट चार",
+      "visual": "दुकान काउंटर पर छोटा टैग 0.4%",
+      "image_prompt": "shop counter with a small price tag icon and a cap symbol, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹2,000+ पर 0.4% (max ₹300)",
+      "music_mood": "tense pulse",
+      "sfx": "टिक"
+    },
+    {
+      "number": 5,
+      "start_seconds": 36,
+      "narration": "दोस्त को भेजे पैसे अब भी मुफ़्त हैं, और सरकार का अनुमान है कि लगभग छियानवे प्रतिशत दुकान वाले payment भी मुफ़्त रहेंगे।",
+      "tone": "आश्वस्त",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "—",
+      "visual": "दो फ़ोन के बीच तीर, हरा निशान",
+      "image_prompt": "two phones exchanging money with a green check mark, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "P2P: मुफ़्त",
+      "music_mood": "हल्का",
+      "sfx": "pop"
+    },
+    {
+      "number": 6,
+      "start_seconds": 44,
+      "narration": "यानी UPI कभी सच में मुफ़्त था ही नहीं… बस उसका बिल आपकी नज़र से दूर था।",
+      "tone": "निष्कर्ष, धीमा",
+      "speed": "धीमी",
+      "pauses": "'था ही नहीं' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "वही बिल अब फ़ोन के पीछे छिपा दिखता है",
+      "image_prompt": "the same paper bill revealed hiding behind the phone, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "मुफ़्त ≠ बिना ख़र्च",
+      "music_mood": "resolve",
+      "sfx": "soft hit"
+    }
+  ],
+  "visual_rules": "Original graphics or AI images only; no other creators' footage, no real logos, no realistic depictions of real people."
+}

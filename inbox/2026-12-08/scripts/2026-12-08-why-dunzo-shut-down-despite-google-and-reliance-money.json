@@ -1,0 +1,130 @@
+{
+  "project_slug": "2026-12-08-why-dunzo-shut-down-despite-google-and-reliance-money",
+  "topic": "Why Dunzo shut down despite Google and Reliance money",
+  "rank": 5,
+  "title_hi": "Google और Reliance का पैसा… फिर भी Dunzo बंद क्यों?",
+  "text_hi": "Google का पैसा… Reliance का पैसा… और फिर भी ये कंपनी बंद हो गई। दो हज़ार चौदह में Dunzo शुरू हुआ — WhatsApp पर बोलो, सामान घर पहुँचेगा। दो हज़ार सत्रह में ये Google से सीधा निवेश पाने वाला पहला भारतीय startup बना। जनवरी दो हज़ार बाईस — Reliance ने बीस करोड़ डॉलर लगाए, पच्चीस दशमलव आठ प्रतिशत हिस्सेदारी। पर घाटा बड़ा था — दो हज़ार इक्कीस में आठ करोड़ अस्सी लाख डॉलर। फिर Dunzo dark stores की दौड़ में कूदा, सामने थे Blinkit, Zepto और Instamart। जनवरी दो हज़ार पच्चीस में Dunzo बंद। कर्मचारी, vendors, delivery workers — कई का पैसा बकाया। और Reliance ने अपने एक हज़ार छह सौ पैंतालीस करोड़ बट्टे खाते में डाल दिए। सबक़ — पैसा कम नहीं था… ग़लती थी अपनी असली ताक़त छोड़कर दूसरों की दौड़ में कूदना।",
+  "word_count": 135,
+  "est_duration_seconds": 56,
+  "claims": [
+    {
+      "sentence": "Dunzo दो हज़ार चौदह में WhatsApp पर चलने वाली pick-up और drop सेवा के रूप में शुरू हुआ।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "दो हज़ार सत्रह में ये Google से सीधा निवेश पाने वाला पहला भारतीय startup बना।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "जनवरी दो हज़ार बाईस में Reliance ने बीस करोड़ डॉलर लगाकर पच्चीस दशमलव आठ प्रतिशत हिस्सेदारी ली।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "दो हज़ार इक्कीस में घाटा आठ करोड़ अस्सी लाख डॉलर आँका गया।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "Dunzo dark stores की ओर मुड़ा और Blinkit, Zepto और Swiggy Instamart से टकराया।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "जनवरी दो हज़ार पच्चीस में Dunzo बंद हुआ और कर्मचारियों, vendors और delivery workers का पैसा बकाया रह गया।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    },
+    {
+      "sentence": "Reliance ने अपना एक हज़ार छह सौ पैंतालीस करोड़ रुपये का निवेश बट्टे खाते में डाल दिया।",
+      "source_url": "https://yourstory.com/2025/08/reliance-writes-off-investment-dunzo"
+    },
+    {
+      "sentence": "Dunzo के पतन की एक वजह अपनी मूल ताक़त से हटकर dark stores की ओर मुड़ना बताई गई है (Rest of World का विश्लेषण)।",
+      "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "narration": "Google का पैसा… Reliance का पैसा… और फिर भी ये कंपनी बंद हो गई।",
+      "tone": "नाटकीय",
+      "speed": "धीमी",
+      "pauses": "हर '…' पर रुकें",
+      "pronunciation": "—",
+      "visual": "दो बड़े थैले पैसे, बीच में बुझती दुकान की लाइट",
+      "image_prompt": "two large money bags beside a small shop whose light is switching off, no logos, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "फिर भी बंद?",
+      "music_mood": "dark suspense",
+      "sfx": "लाइट बंद होने का click"
+    },
+    {
+      "number": 2,
+      "start_seconds": 4,
+      "narration": "दो हज़ार चौदह में Dunzo शुरू हुआ — WhatsApp पर बोलो, सामान घर पहुँचेगा। दो हज़ार सत्रह में ये Google से सीधा निवेश पाने वाला पहला भारतीय startup बना।",
+      "tone": "कहानी वाला",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "Dunzo = डन-ज़ो",
+      "visual": "चैट बबल से स्कूटर पर डिलीवरी",
+      "image_prompt": "chat bubble turning into a delivery scooter rider in a city lane, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "2014 → 2017",
+      "music_mood": "upbeat",
+      "sfx": "message ping"
+    },
+    {
+      "number": 3,
+      "start_seconds": 16,
+      "narration": "जनवरी दो हज़ार बाईस — Reliance ने बीस करोड़ डॉलर लगाए, पच्चीस दशमलव आठ प्रतिशत हिस्सेदारी।",
+      "tone": "ऊँचाई",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "—",
+      "visual": "ग्राफ़ ऊपर जाता",
+      "image_prompt": "line graph shooting upward, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "$200M | 25.8%",
+      "music_mood": "peak",
+      "sfx": "whoosh"
+    },
+    {
+      "number": 4,
+      "start_seconds": 23,
+      "narration": "पर घाटा बड़ा था — दो हज़ार इक्कीस में आठ करोड़ अस्सी लाख डॉलर। फिर Dunzo dark stores की दौड़ में कूदा, सामने थे Blinkit, Zepto और Instamart।",
+      "tone": "मोड़",
+      "speed": "थोड़ी तेज़",
+      "pauses": "'पर' के बाद रुकें",
+      "pronunciation": "Instamart = इंस्टामार्ट",
+      "visual": "तीन तेज़ स्कूटर आगे, एक पीछे छूटता",
+      "image_prompt": "four delivery scooters racing, one falling behind, no logos, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "घाटा $88M (2021)",
+      "music_mood": "tense",
+      "sfx": "race whoosh"
+    },
+    {
+      "number": 5,
+      "start_seconds": 35,
+      "narration": "जनवरी दो हज़ार पच्चीस में Dunzo बंद। कर्मचारी, vendors, delivery workers — कई का पैसा बकाया। और Reliance ने अपने एक हज़ार छह सौ पैंतालीस करोड़ बट्टे खाते में डाल दिए।",
+      "tone": "भारी",
+      "speed": "धीमी",
+      "pauses": "'बंद' के बाद रुकें",
+      "pronunciation": "बट्टे खाते",
+      "visual": "ख़ाली dark store, शटर गिरता",
+      "image_prompt": "empty warehouse with a shutter coming down, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹1,645 करोड़ write-off",
+      "music_mood": "sombre",
+      "sfx": "शटर गिरना"
+    },
+    {
+      "number": 6,
+      "start_seconds": 48,
+      "narration": "सबक़ — पैसा कम नहीं था… ग़लती थी अपनी असली ताक़त छोड़कर दूसरों की दौड़ में कूदना।",
+      "tone": "निष्कर्ष",
+      "speed": "धीमी",
+      "pauses": "'कम नहीं था' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "एक अकेला रास्ता बनाम भीड़ वाली रेस",
+      "image_prompt": "a lone path versus a crowded race track, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "असली ताक़त मत छोड़ो",
+      "music_mood": "resolve",
+      "sfx": "soft hit"
+    }
+  ],
+  "visual_rules": "Original graphics or AI images only; no other creators' footage, no real logos, no realistic depictions of real people."
+}

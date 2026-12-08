@@ -1,0 +1,407 @@
+{
+  "run_date": "2026-12-08",
+  "topics": [
+    {
+      "topic": "Who really paid for free UPI",
+      "category": "technology",
+      "rank": 1,
+      "format": "reel",
+      "title_hi": "मुफ़्त UPI का बिल आख़िर कौन भर रहा था?",
+      "angle": "UPI felt free since January 2020, but banks, fintechs and government incentive money carried the cost; from 15 October 2026 large merchant payments carry a 0.4% fee. Explained as a 'free thing, hidden bill' unit-economics story.",
+      "why_viral": "Today's strongest format is the 'cheap or free, so who earns?' paradox; this applies it to the payment app every viewer uses daily, with fresh news (October 2026 fee). Reference videos: https://www.youtube.com/watch?v=tTuQeXeMbug (971,692 views at 2026-12-08T05:18Z, published 2026-12-03, channel 12,700 subs); https://www.youtube.com/shorts/ookzbNdkyCs (24,988 views at 2026-12-08T05:18Z, published 2026-11-30, channel 190 subs); https://www.youtube.com/shorts/ThsnyRyWcrk (32,442 views at 2026-12-08T05:18Z, published 2026-12-01, channel 190 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=tTuQeXeMbug",
+        "https://www.youtube.com/shorts/ookzbNdkyCs",
+        "https://www.youtube.com/shorts/ThsnyRyWcrk"
+      ],
+      "facts": [
+        {
+          "text": "Zero MDR on BHIM-UPI and RuPay debit card transactions was introduced in January 2020.",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874"
+        },
+        {
+          "text": "Government incentive payouts for BHIM-UPI were ₹957 crore in FY2021-22, ₹1,802 crore in FY2022-23 and ₹3,268 crore in FY2023-24.",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874"
+        },
+        {
+          "text": "A ₹1,500 crore incentive scheme for FY2024-25 paid 0.15% on small-merchant UPI payments up to ₹2,000.",
+          "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2112874"
+        },
+        {
+          "text": "So far the costs of operating UPI have been borne by banks and fintech companies, supported by government incentives.",
+          "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+        },
+        {
+          "text": "From 15 October 2026, a 0.4% MDR applies to UPI payments to businesses above ₹2,000, capped at ₹300; person-to-person transfers stay free.",
+          "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+        },
+        {
+          "text": "Railways, telecom, insurance, fuel and agricultural inputs pay a flat ₹5 instead; the government estimates about 96% of person-to-merchant transactions stay free.",
+          "source_url": "https://yourstory.com/2026/09/upis-new-pricing-phase-who-pays-who-benefits"
+        },
+        {
+          "text": "UPI processed a record 24.51 billion transactions in one month (August 2026).",
+          "source_url": "https://www.aljazeera.com/features/2026/9/17/india-to-impose-controversial-fee-for-upi-instant-payments-who-benefits"
+        }
+      ],
+      "audience_interest": "Every smartphone user in India; merchants and shopkeepers directly affected by the new fee.",
+      "hook": "जो UPI आपको मुफ़्त लगता था… उसका बिल कोई और भर रहा था।",
+      "duration_seconds": 50,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Topic is in the news since September 2026, so news channels have covered the fee; the 'who paid all along' history angle is less covered.",
+      "originality": 74,
+      "confidence": "high"
+    },
+    {
+      "topic": "Indian Railways subsidy on every ticket",
+      "category": "infrastructure",
+      "rank": 2,
+      "format": "reel",
+      "title_hi": "आपका रेल टिकट आधा किसी और के पैसे से चलता है",
+      "angle": "Unit economics of a train ticket: the government told Parliament that passenger travel gets an average 45% subsidy on cost, ₹60,466 crore in 2023-24 across 720 crore-plus passengers.",
+      "why_viral": "Mirrors the top breakout ('₹180 thali, how does the owner earn?') with India's most-used service, and the metro-loss video shows infrastructure money angles also move. Reference videos: https://www.youtube.com/watch?v=yK5qzWIINs8 (2,275,109 views at 2026-12-08T05:18Z, published 2026-11-29, channel 12,000 subs); https://www.youtube.com/watch?v=r0dXMd8bbyI (62,989 views at 2026-12-08T05:18Z, published 2026-12-05, channel 2,390 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=yK5qzWIINs8",
+        "https://www.youtube.com/watch?v=r0dXMd8bbyI"
+      ],
+      "facts": [
+        {
+          "text": "Indian Railways gives a 45% subsidy on the cost of passenger travel, according to the minister's written reply in the Rajya Sabha on 8 August 2025.",
+          "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+        },
+        {
+          "text": "The passenger subsidy was ₹60,466 crore in FY2023-24.",
+          "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+        },
+        {
+          "text": "More than 720 crore passengers travelled (as stated in the same reply).",
+          "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+        },
+        {
+          "text": "Fares were rationalised from July 2025 after a gap of more than five years.",
+          "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+        },
+        {
+          "text": "In January 2024 the minister gave the example: if a ticket costs ₹100, Railways charges only ₹45.",
+          "source_url": "https://www.business-standard.com/industry/news/every-passenger-gets-55-concession-on-train-journeys-says-vaishnaw-124011200302_1.html"
+        }
+      ],
+      "audience_interest": "Mass Indian audience: almost every viewer has bought a train ticket.",
+      "hook": "आपका ट्रेन टिकट जितने का है… आपके सफ़र का असली ख़र्च उससे कहीं ज़्यादा है।",
+      "duration_seconds": 45,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. News coverage of the minister's statements exists; short-form unit-economics treatment appears limited.",
+      "originality": 70,
+      "confidence": "high"
+    },
+    {
+      "topic": "Amul and the farmer's share of your rupee",
+      "category": "business",
+      "rank": 3,
+      "format": "reel",
+      "title_hi": "अमूल के ₹100 में से किसान को कितना मिलता है?",
+      "angle": "Not the Amul brand story but the money flow: Amul says 80-85% of the consumer's rupee reaches farmers versus about a third elsewhere, because farmers own all three tiers.",
+      "why_viral": "Margin-reveal videos (showroom margin, scrap value chain, thali economics) are breaking out on tiny channels; this is a margin reveal on a product every home buys. Reference videos: https://www.youtube.com/watch?v=yK5qzWIINs8 (2,275,109 views at 2026-12-08T05:18Z, published 2026-11-29, channel 12,000 subs); https://www.youtube.com/watch?v=P1z_z9Uj3aM (317,011 views at 2026-12-08T05:18Z, published 2026-11-29, channel 1,080 subs); https://www.youtube.com/watch?v=lScH1VgW0AY (807,714 views at 2026-12-08T05:18Z, published 2026-11-29, channel 4,380 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=yK5qzWIINs8",
+        "https://www.youtube.com/watch?v=P1z_z9Uj3aM",
+        "https://www.youtube.com/watch?v=lScH1VgW0AY"
+      ],
+      "facts": [
+        {
+          "text": "GCMMF COO Jayen Mehta said dairy farmers in India get about 80-85% of the rupee spent by the consumer (June 2022).",
+          "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+        },
+        {
+          "text": "Mehta said that elsewhere only about one-third goes to the farmer.",
+          "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+        },
+        {
+          "text": "Mehta said Amul's farmers own all three tiers: production, processing and marketing.",
+          "source_url": "https://eng.ruralvoice.in/dairy-farmers-in-india-get-about-80-85-per-cent-of-the-rupee-spent-by-the-consumer-says-jayen-mehta"
+        },
+        {
+          "text": "Amul's 80-85% figure is self-reported and has not been independently audited; a Harvard Business School case puts it at 80% versus 35-40% in Western markets.",
+          "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+        },
+        {
+          "text": "About 36.4 lakh farmers supply Amul through more than 18,000 village societies.",
+          "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+        },
+        {
+          "text": "Amul's brand turnover crossed ₹1 lakh crore in FY2025-26.",
+          "source_url": "https://yourstory.com/2026/07/amul-cooperative-business-model-farmer-owned-dairy"
+        }
+      ],
+      "audience_interest": "Every Indian household; rural and dairy-farming viewers.",
+      "hook": "आप अमूल के दूध पर सौ रुपये खर्च करते हैं… किसान तक कितने पहुँचते हैं?",
+      "duration_seconds": 50,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Amul's history (Kurien, Operation Flood) is widely covered; the consumer-rupee split is a narrower, less-covered angle.",
+      "originality": 68,
+      "confidence": "medium"
+    },
+    {
+      "topic": "Indian banknotes are made of cotton",
+      "category": "unusual",
+      "rank": 4,
+      "format": "reel",
+      "title_hi": "आपकी जेब का नोट कागज़ नहीं, कपास है",
+      "angle": "Everyday object, surprising material: RBI says banknote paper is 100% cotton, printed at only four presses; printing cost ₹6,372.8 crore in FY25, and a polymer note pilot is being considered.",
+      "why_viral": "Counter-intuitive 'it's not what you think' shorts are moving fast (company that doesn't make colours, tyre maker and star ratings); this one is about an object in every viewer's pocket. Reference videos: https://www.youtube.com/shorts/K8ZMBuShXvs (98,099 views at 2026-12-08T05:18Z, published 2026-12-04, channel 145,000 subs); https://www.youtube.com/shorts/NKrzn8YuTN0 (26,795 views at 2026-12-08T05:18Z, published 2026-12-06, channel 1,030,000 subs); https://www.youtube.com/shorts/LHtjTcII27k (18,697 views at 2026-12-08T05:18Z, published 2026-12-01, channel 27,900 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/shorts/K8ZMBuShXvs",
+        "https://www.youtube.com/shorts/NKrzn8YuTN0",
+        "https://www.youtube.com/shorts/LHtjTcII27k"
+      ],
+      "facts": [
+        {
+          "text": "RBI says the paper used for printing banknotes in India is made of 100% cotton.",
+          "source_url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136"
+        },
+        {
+          "text": "Banknotes are printed at four presses: Nasik and Dewas (Government of India, SPMCIL) and Mysuru and Salboni (RBI subsidiary BRBNMPL).",
+          "source_url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=136"
+        },
+        {
+          "text": "Expenditure on printing currency notes was ₹6,372.8 crore in FY25, up from ₹5,101.4 crore the year before.",
+          "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+        },
+        {
+          "text": "About 23.8 billion pieces of soiled notes were disposed of in FY25.",
+          "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+        },
+        {
+          "text": "RBI is reported (May 2026) to be planning polymer banknotes, with a pilot likely; more than 60 countries use them and Australia was first, in 1988.",
+          "source_url": "https://www.business-standard.com/finance/news/what-are-plastic-banknotes-why-is-rbi-considering-them-now-126052900458_1.html"
+        }
+      ],
+      "audience_interest": "General Indian audience; trivia and general-knowledge viewers.",
+      "hook": "आपकी जेब में जो नोट है… वो कागज़ का बना ही नहीं है।",
+      "duration_seconds": 40,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Cotton-note trivia exists in GK content; the printing-cost and polymer-pilot update is fresher.",
+      "originality": 66,
+      "confidence": "high"
+    },
+    {
+      "topic": "Why Dunzo shut down despite Google and Reliance money",
+      "category": "startups",
+      "rank": 5,
+      "format": "reel",
+      "title_hi": "Google और Reliance का पैसा… फिर भी Dunzo बंद क्यों?",
+      "angle": "Not a generic rise-and-fall: the lesson is that Dunzo left its original concierge strength to fight a cash-burning dark-store race, and even a $200 million backer could not save it.",
+      "why_viral": "Rise-and-fall of familiar names is the second-strongest format today (Barbeque Nation 1.01M views, 'कैसे बर्बाद हुआ' 761k). Reference videos: https://www.youtube.com/watch?v=2D0tG_REgBM (760,893 views at 2026-12-08T05:18Z, published 2026-11-28, channel 2,490 subs); https://www.youtube.com/watch?v=WuATiy1zDxA (1,013,785 views at 2026-12-08T05:18Z, published 2026-11-24, channel 25,100 subs); https://www.youtube.com/shorts/9yo5HiFtGrI (100,541 views at 2026-12-08T05:18Z, published 2026-11-27, channel 8,330 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=2D0tG_REgBM",
+        "https://www.youtube.com/watch?v=WuATiy1zDxA",
+        "https://www.youtube.com/shorts/9yo5HiFtGrI"
+      ],
+      "facts": [
+        {
+          "text": "Dunzo launched in 2014 as a WhatsApp-based concierge pick-up and drop-off service.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "It was the first Indian startup to receive a direct investment from Google, in 2017.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "In January 2022 Reliance invested $200 million for a 25.8% stake, becoming its largest shareholder.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "Dunzo's losses were pegged at $88 million in 2021.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "It pivoted to dark stores and faced Blinkit, Zepto and Swiggy Instamart; layoffs came in rounds in 2023.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "Dunzo shut down in January 2025, leaving staff, vendors and delivery workers unpaid.",
+          "source_url": "https://restofworld.org/2025/dunzo-shutdown-india-quick-commerce/"
+        },
+        {
+          "text": "Reliance wrote off its ₹1,645 crore investment, per its annual report.",
+          "source_url": "https://yourstory.com/2025/08/reliance-writes-off-investment-dunzo"
+        }
+      ],
+      "audience_interest": "Urban young viewers, startup and quick-commerce users.",
+      "hook": "Google का पैसा… Reliance का पैसा… और फिर भी ये कंपनी बंद हो गई।",
+      "duration_seconds": 50,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Dunzo's collapse got startup-media coverage in 2025; Hindi short-form coverage appears lighter, but medium competition is likely.",
+      "originality": 60,
+      "confidence": "medium"
+    },
+    {
+      "topic": "Parle-G shrinkflation: same price, smaller pack",
+      "category": "brands",
+      "rank": 6,
+      "format": "reel",
+      "title_hi": "Parle-G का दाम नहीं बढ़ा… बिस्किट घट गए",
+      "angle": "The 'magic price point' trick: the small Parle-G pack went from 100 g in 1994 to 55 g by 2022 while the price barely moved.",
+      "why_viral": "Brand-strategy videos on iconic Indian brands (Parle-G vs Reliance 324k) are moving; shrinkflation is a hidden-trick reveal. Reference videos: https://www.youtube.com/watch?v=i-IlrPRM3C8 (323,735 views at 2026-12-08T05:18Z, published 2026-11-28, channel 2,850 subs); https://www.youtube.com/watch?v=979hzT5fiYU (547,731 views at 2026-12-08T05:18Z, published 2026-11-26, channel 2,850 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=i-IlrPRM3C8",
+        "https://www.youtube.com/watch?v=979hzT5fiYU"
+      ],
+      "facts": [
+        {
+          "text": "Parle-G's small pack weighed 100 g in 1994 and 55 g by 2022, a 45% fall in quantity.",
+          "source_url": "https://www.outlookbusiness.com/corporate/fmcg-5-10-rupees-packs-costs-rising-brands-margins-declining-shrinkflation"
+        },
+        {
+          "text": "Its price stayed at ₹4 until 2021, when it rose to ₹5.",
+          "source_url": "https://www.outlookbusiness.com/corporate/fmcg-5-10-rupees-packs-costs-rising-brands-margins-declining-shrinkflation"
+        },
+        {
+          "text": "Britannia's ₹5 and ₹10 packs made up 60-65% of its sales, per a June 2026 Economic Times report cited by Outlook Business.",
+          "source_url": "https://www.outlookbusiness.com/corporate/fmcg-5-10-rupees-packs-costs-rising-brands-margins-declining-shrinkflation"
+        }
+      ],
+      "audience_interest": "Every Indian household; nostalgia for Parle-G.",
+      "hook": "पारले-जी का दाम नहीं बढ़ा… पर आपके हिस्से के बिस्किट चुपचाप कम हो गए।",
+      "duration_seconds": 40,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Shrinkflation is covered by news sites; Parle-G is a popular subject, so competition is moderate.",
+      "originality": 58,
+      "confidence": "medium"
+    },
+    {
+      "topic": "Boroline gave away one lakh tubes on Independence Day",
+      "category": "brands",
+      "rank": 7,
+      "format": "reel",
+      "title_hi": "आज़ादी के दिन मुफ़्त बँटी एक लाख ट्यूब",
+      "angle": "A swadeshi brand's single gesture: on 15 August 1947 Boroline reportedly gave away almost one lakh tubes free.",
+      "why_viral": "Indian-brand origin stories (Nirma 57k in 3.6 days, Bindu Jeera 862k) perform; Boroline is far less covered than Nirma. Reference videos: https://www.youtube.com/shorts/TxH0Tlb5AFk (57,430 views at 2026-12-08T05:18Z, published 2026-12-04, channel 7,150 subs); https://www.youtube.com/shorts/HZXZBvvvggQ (861,644 views at 2026-12-08T05:18Z, published 2026-11-27, channel 7,150 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/shorts/TxH0Tlb5AFk",
+        "https://www.youtube.com/shorts/HZXZBvvvggQ"
+      ],
+      "facts": [
+        {
+          "text": "Boroline was made by Gour Mohon Dutta's G D Pharmaceuticals from 1929.",
+          "source_url": "https://www.thebetterindia.com/173787/bengal-boroline-gd-pharmaceutical-swadeshi-movement-india/"
+        },
+        {
+          "text": "It was launched partly as a protest against foreign goods sold by the British at exorbitant rates.",
+          "source_url": "https://www.thebetterindia.com/173787/bengal-boroline-gd-pharmaceutical-swadeshi-movement-india/"
+        },
+        {
+          "text": "The company reportedly distributed almost 1,00,000 tubes free when India gained independence.",
+          "source_url": "https://www.thebetterindia.com/173787/bengal-boroline-gd-pharmaceutical-swadeshi-movement-india/"
+        }
+      ],
+      "audience_interest": "Bengal and pan-India nostalgia audience; brand-history viewers.",
+      "hook": "पंद्रह अगस्त उन्नीस सौ सैंतालीस… एक कंपनी ने अपना माल मुफ़्त बाँट दिया।",
+      "duration_seconds": 35,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Boroline is covered by a few long-form articles; little short-form Hindi coverage was seen today.",
+      "originality": 72,
+      "confidence": "low"
+    },
+    {
+      "topic": "New Pamban bridge: India's first vertical lift sea bridge",
+      "category": "infrastructure",
+      "rank": 8,
+      "format": "reel",
+      "title_hi": "समंदर पर बना पुल जो ऊपर उठ जाता है",
+      "angle": "Engineering reveal: a 72.5 m span of the 2.07 km bridge lifts 17 m so ships can pass, replacing a 1914 bridge closed in 2022.",
+      "why_viral": "Infrastructure and unusual-engineering shorts are moving (metro economics, odd real-world stories). Reference videos: https://www.youtube.com/watch?v=r0dXMd8bbyI (62,989 views at 2026-12-08T05:18Z, published 2026-12-05, channel 2,390 subs); https://www.youtube.com/shorts/eXbinbzlvIA (142,552 views at 2026-12-08T05:18Z, published 2026-12-06, channel 27,900 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=r0dXMd8bbyI",
+        "https://www.youtube.com/shorts/eXbinbzlvIA"
+      ],
+      "facts": [
+        {
+          "text": "The New Pamban Bridge is 2.07 km long across the Palk Strait.",
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895"
+        },
+        {
+          "text": "Its 72.5 m navigational span can be lifted up to 17 m for ships; the bridge is 3 m higher than the old one.",
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895"
+        },
+        {
+          "text": "The original bridge was built in 1914 with a Scherzer rolling lift span.",
+          "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895"
+        },
+        {
+          "text": "It was built by RVNL at a cost of ₹535 crore; the old bridge was closed in 2022 after severe corrosion.",
+          "source_url": "https://www.deccanherald.com/amp/story/india%2Ftamil-nadu%2Fpm-modi-to-inaugurate-indias-first-vertical-sea-bridge-worth-rs-535-cr-in-rameswaram-on-april-6-3479592"
+        }
+      ],
+      "audience_interest": "Infrastructure and engineering fans; South India and pilgrims to Rameswaram.",
+      "hook": "ये पुल ट्रेन के लिए है… पर जहाज़ आए तो ये ऊपर उठ जाता है।",
+      "duration_seconds": 40,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. Heavily covered at its April 2025 opening; needs the engineering 'how it lifts' angle to stand out.",
+      "originality": 48,
+      "confidence": "medium"
+    },
+    {
+      "topic": "BSE began with brokers under a banyan tree",
+      "category": "history",
+      "rank": 9,
+      "format": "reel",
+      "title_hi": "बरगद के पेड़ के नीचे शुरू हुआ शेयर बाज़ार",
+      "angle": "Origin of Dalal Street: about two dozen brokers paid ₹1 each in 1875 to form an association that became BSE.",
+      "why_viral": "Money and investing videos are among today's biggest (plot investing 1.22M views); history of the market itself is a fresh entry point. Reference videos: https://www.youtube.com/watch?v=C6Hn2SUDH-o (1,223,289 views at 2026-12-08T05:18Z, published 2026-11-29, channel 2,660 subs); https://www.youtube.com/shorts/h06W6oP6jZQ (38,045 views at 2026-12-08T05:18Z, published 2026-11-27, channel 4,590 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/watch?v=C6Hn2SUDH-o",
+        "https://www.youtube.com/shorts/h06W6oP6jZQ"
+      ],
+      "facts": [
+        {
+          "text": "Around 20-22 stockbrokers began meeting and trading under a banyan tree from the 1850s.",
+          "source_url": "https://www.business-standard.com/amp/markets/news/150-years-from-the-banyan-tree-the-story-of-bse-people-who-shaped-growth-125070300838_1.html"
+        },
+        {
+          "text": "In 1875 a little more than two dozen brokers formed an association by contributing ₹1 each: the Native Share and Stock Brokers' Association.",
+          "source_url": "https://www.business-standard.com/amp/markets/news/150-years-from-the-banyan-tree-the-story-of-bse-people-who-shaped-growth-125070300838_1.html"
+        },
+        {
+          "text": "The association grew to 361 members by 1909 and acquired a building on Dalal Street in January 1899.",
+          "source_url": "https://www.business-standard.com/amp/markets/news/150-years-from-the-banyan-tree-the-story-of-bse-people-who-shaped-growth-125070300838_1.html"
+        },
+        {
+          "text": "BSE launched online trading (BOLT) on 14 March 1995.",
+          "source_url": "https://www.business-standard.com/amp/markets/news/150-years-from-the-banyan-tree-the-story-of-bse-people-who-shaped-growth-125070300838_1.html"
+        }
+      ],
+      "audience_interest": "Retail investors and young viewers new to the stock market.",
+      "hook": "आज जहाँ लाखों करोड़ का कारोबार होता है… वो एक पेड़ के नीचे शुरू हुआ था।",
+      "duration_seconds": 40,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. BSE's 150th year (2025) brought news coverage; moderate.",
+      "originality": 55,
+      "confidence": "medium"
+    },
+    {
+      "topic": "JRD Tata's first flight carried mail, not passengers",
+      "category": "history",
+      "rank": 10,
+      "format": "reel",
+      "title_hi": "एयर इंडिया की पहली उड़ान में यात्री नहीं, चिट्ठियाँ थीं",
+      "angle": "The first flight of what became Air India was a single-engine Puss Moth carrying mail from Karachi to Bombay on 15 October 1932.",
+      "why_viral": "Aviation and Indian corporate history (airline startup 101k, Mahindra vs Toyota 941k) perform. Reference videos: https://www.youtube.com/shorts/9yo5HiFtGrI (100,541 views at 2026-12-08T05:18Z, published 2026-11-27, channel 8,330 subs); https://www.youtube.com/watch?v=hy7yVWLWbhU (940,996 views at 2026-12-08T05:18Z, published 2026-11-26, channel 119,000 subs).",
+      "reference_videos": [
+        "https://www.youtube.com/shorts/9yo5HiFtGrI",
+        "https://www.youtube.com/watch?v=hy7yVWLWbhU"
+      ],
+      "facts": [
+        {
+          "text": "JRD Tata flew from Karachi to Bombay via Ahmedabad on 15 October 1932 in a Puss Moth carrying mail.",
+          "source_url": "https://www.tata.com/newsroom/heritage/jrd-tata-song-of-the-clouds"
+        },
+        {
+          "text": "Bombay received fifty-five pounds of mail; the flight had been postponed a month by monsoon flooding at Juhu.",
+          "source_url": "https://www.tata.com/newsroom/heritage/jrd-tata-song-of-the-clouds"
+        },
+        {
+          "text": "The airline was nationalised in 1953 and returned to the Tata group in January 2022.",
+          "source_url": "https://businesstoday.in/latest/corporate/story/soared-joyfully-from-karachi-how-jrd-tata-described-his-first-air-india-flight-on-this-day-in-1932-349971-2022-10-15"
+        }
+      ],
+      "audience_interest": "Aviation fans; Tata and Air India interest.",
+      "hook": "एयर इंडिया की पहली उड़ान में एक भी यात्री नहीं था।",
+      "duration_seconds": 40,
+      "competition": "Not measured: no competing video on this exact subject appeared in today's research set. JRD and Air India history is fairly well covered; the 'mail, not passengers' angle is narrower.",
+      "originality": 52,
+      "confidence": "medium"
+    }
+  ]
+}

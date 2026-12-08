@@ -1,0 +1,122 @@
+{
+  "project_slug": "2026-12-08-indian-railways-subsidy-on-every-ticket",
+  "topic": "Indian Railways subsidy on every ticket",
+  "rank": 2,
+  "title_hi": "आपका रेल टिकट आधा किसी और के पैसे से चलता है",
+  "text_hi": "आपका ट्रेन टिकट जितने का है… आपके सफ़र का असली ख़र्च उससे कहीं ज़्यादा है। अगस्त दो हज़ार पच्चीस में सरकार ने राज्यसभा में बताया — यात्री सफ़र की लागत पर औसतन पैंतालीस प्रतिशत सब्सिडी है। रेल मंत्री ने एक बार इसे ऐसे समझाया था — सौ रुपये का सफ़र, और रेलवे लेता है सिर्फ़ पैंतालीस रुपये। दो हज़ार तेईस-चौबीस में ये सब्सिडी पहुँची साठ हज़ार चार सौ छियासठ करोड़ रुपये तक। और यात्री? सात सौ बीस करोड़ से ज़्यादा। मोटा हिसाब लगाएँ तो हर यात्री पर औसतन लगभग चौरासी रुपये। तो अगली बार टिकट महँगा लगे… याद रखिए, सफ़र का पूरा बिल आपने कभी भरा ही नहीं।",
+  "word_count": 108,
+  "est_duration_seconds": 45,
+  "claims": [
+    {
+      "sentence": "सरकार ने अगस्त दो हज़ार पच्चीस में राज्यसभा में बताया कि यात्री सफ़र की लागत पर औसतन पैंतालीस प्रतिशत सब्सिडी दी जाती है।",
+      "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+    },
+    {
+      "sentence": "दो हज़ार तेईस-चौबीस में ये सब्सिडी साठ हज़ार चार सौ छियासठ करोड़ रुपये थी।",
+      "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+    },
+    {
+      "sentence": "उसी जवाब के मुताबिक़ सात सौ बीस करोड़ से ज़्यादा यात्रियों ने सफ़र किया।",
+      "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+    },
+    {
+      "sentence": "जनवरी दो हज़ार चौबीस में रेल मंत्री ने उदाहरण दिया था कि सौ रुपये के सफ़र पर रेलवे सिर्फ़ पैंतालीस रुपये लेता है।",
+      "source_url": "https://www.business-standard.com/industry/news/every-passenger-gets-55-concession-on-train-journeys-says-vaishnaw-124011200302_1.html"
+    },
+    {
+      "sentence": "किराए पाँच साल से ज़्यादा के अंतर के बाद जुलाई दो हज़ार पच्चीस में बदले गए।",
+      "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+    },
+    {
+      "sentence": "मोटा हिसाब: साठ हज़ार चार सौ छियासठ करोड़ को सात सौ बीस करोड़ यात्रियों से भाग दें तो लगभग चौरासी रुपये प्रति यात्री आता है (दोनों संख्याएँ इसी स्रोत से; भाग हमारा अपना हिसाब है)।",
+      "source_url": "https://www.newsonair.gov.in/indian-railways-provides-affordable-travel-to-over-720-crore-passengers-ashwini-vaishnaw"
+    }
+  ],
+  "scenes": [
+    {
+      "number": 1,
+      "start_seconds": 0,
+      "narration": "आपका ट्रेन टिकट जितने का है… आपके सफ़र का असली ख़र्च उससे कहीं ज़्यादा है।",
+      "tone": "राज़ वाला",
+      "speed": "धीमी",
+      "pauses": "'जितने का है' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "टिकट आधा फटा, पीछे बड़ा बिल",
+      "image_prompt": "a train ticket torn in half with a much larger bill behind it, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "असली ख़र्च?",
+      "music_mood": "धीमा suspense",
+      "sfx": "कागज़ फटना"
+    },
+    {
+      "number": 2,
+      "start_seconds": 4,
+      "narration": "अगस्त दो हज़ार पच्चीस में सरकार ने राज्यसभा में बताया — यात्री सफ़र की लागत पर औसतन पैंतालीस प्रतिशत सब्सिडी है।",
+      "tone": "तथ्य वाला",
+      "speed": "सामान्य",
+      "pauses": "—",
+      "pronunciation": "राज्यसभा",
+      "visual": "संसद जैसी गोल इमारत की सादी आकृति (असली तस्वीर नहीं)",
+      "image_prompt": "simple stylised circular parliament silhouette, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "45% सब्सिडी",
+      "music_mood": "corporate beat",
+      "sfx": "—"
+    },
+    {
+      "number": 3,
+      "start_seconds": 13,
+      "narration": "रेल मंत्री ने एक बार इसे ऐसे समझाया था — सौ रुपये का सफ़र, और रेलवे लेता है सिर्फ़ पैंतालीस रुपये।",
+      "tone": "उदाहरण वाला",
+      "speed": "थोड़ी धीमी",
+      "pauses": "'सौ रुपये' और 'पैंतालीस' पर ज़ोर",
+      "pronunciation": "—",
+      "visual": "₹100 के सिक्कों में से ₹45 हिस्सा रंगीन",
+      "image_prompt": "a stack of 100 coins where only 45 are highlighted, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹100 → ₹45",
+      "music_mood": "pulse",
+      "sfx": "सिक्के"
+    },
+    {
+      "number": 4,
+      "start_seconds": 22,
+      "narration": "दो हज़ार तेईस-चौबीस में ये सब्सिडी पहुँची साठ हज़ार चार सौ छियासठ करोड़ रुपये तक। और यात्री? सात सौ बीस करोड़ से ज़्यादा।",
+      "tone": "बड़ा खुलासा",
+      "speed": "सामान्य",
+      "pauses": "'और यात्री?' के बाद रुकें",
+      "pronunciation": "—",
+      "visual": "विशाल भीड़ वाला प्लेटफ़ॉर्म, ऊपर बड़ी संख्या",
+      "image_prompt": "huge crowded railway platform seen from above as tiny dots, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "₹60,466 करोड़ | 720 करोड़+ यात्री",
+      "music_mood": "build-up",
+      "sfx": "ट्रेन की सीटी"
+    },
+    {
+      "number": 5,
+      "start_seconds": 34,
+      "narration": "मोटा हिसाब लगाएँ तो हर यात्री पर औसतन लगभग चौरासी रुपये।",
+      "tone": "हिसाब वाला",
+      "speed": "धीमी",
+      "pauses": "—",
+      "pronunciation": "—",
+      "visual": "calculator पर भाग",
+      "image_prompt": "calculator dividing a big number by a crowd icon, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "≈ ₹84 / यात्री (हिसाब)",
+      "music_mood": "pulse",
+      "sfx": "calculator बीप"
+    },
+    {
+      "number": 6,
+      "start_seconds": 39,
+      "narration": "तो अगली बार टिकट महँगा लगे… याद रखिए, सफ़र का पूरा बिल आपने कभी भरा ही नहीं।",
+      "tone": "निष्कर्ष",
+      "speed": "धीमी",
+      "pauses": "अंत से पहले रुकें",
+      "pronunciation": "—",
+      "visual": "ट्रेन सूर्यास्त में",
+      "image_prompt": "a train crossing a bridge at sunset, flat 2D editorial illustration, muted Indian palette, vertical 9:16, no logos, no text, no real people",
+      "on_screen_text": "पूरा बिल आपने नहीं भरा",
+      "music_mood": "resolve",
+      "sfx": "soft hit"
+    }
+  ],
+  "visual_rules": "Original graphics or AI images only; no other creators' footage, no real logos, no realistic depictions of real people."
+}
