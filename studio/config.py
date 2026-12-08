@@ -39,6 +39,10 @@ class Settings(BaseSettings):
     youtube_api_key: str = ""
     youtube_oauth_client_file: Path = Path("secrets/youtube_client.json")
     elevenlabs_api_key: str = ""
+    voice_engine: str = "azure"  # azure (free tier, hi-IN-MadhurNeural) or piper (offline)
+    azure_speech_key: str = ""
+    azure_speech_region: str = ""
+    azure_voice: str = "hi-IN-MadhurNeural"
     meta_app_id: str = ""
     meta_app_secret: str = ""
     instagram_user_id: str = ""
