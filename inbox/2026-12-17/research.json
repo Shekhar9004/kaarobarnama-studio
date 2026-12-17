@@ -1,0 +1,3436 @@
+{
+ "run_date": "2026-12-17",
+ "collected_at": "2026-12-17T06:15:32.481349+00:00",
+ "source_counts": {
+  "youtube_most_popular_IN": 49,
+  "youtube_search:shorts": 74,
+  "youtube_search:all": 75
+ },
+ "videos": [
+  {
+   "platform": "youtube",
+   "external_id": "D3i428whieY",
+   "url": "https://www.youtube.com/watch?v=D3i428whieY",
+   "title": "O Pori - Lyrical | Gangs of Secunderabad | Imran, Apoorva Rao | Rahul Sipligunj | Mani D Maxx",
+   "creator_name": "Lahari Music",
+   "creator_id": "UCnSqxrSfo1sK4WZ7nBpYW1Q",
+   "creator_followers": 19300000,
+   "published_at": "2026-12-16T05:35:07Z",
+   "duration_seconds": 263,
+   "category": "10",
+   "language": "te",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 855259,
+    "likes": 75614,
+    "comments": 2778,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "ICA0FzFn1eE",
+   "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE",
+   "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+   "creator_name": "Red Chillies Entertainment",
+   "creator_id": "UCjJKg01HAP01xCLVhDmnLhw",
+   "creator_followers": 14300000,
+   "published_at": "2026-12-15T06:45:15Z",
+   "duration_seconds": 225,
+   "category": "24",
+   "language": "en",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 90118053,
+    "likes": 720989,
+    "comments": 84251,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "Aivr89SR5jk",
+   "url": "https://www.youtube.com/watch?v=Aivr89SR5jk",
+   "title": "[WatchParty] Google Play Arena | BGMI Finals - Day 2",
+   "creator_name": "Snax Gaming",
+   "creator_id": "UCQfBN7Ut5TiZJAhMo_Rgfyw",
+   "creator_followers": 2780000,
+   "published_at": "2026-12-16T14:18:55Z",
+   "duration_seconds": 18073,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 2479142,
+    "likes": 58617,
+    "comments": 96,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "-PcPw0RgOQM",
+   "url": "https://www.youtube.com/watch?v=-PcPw0RgOQM",
+   "title": "#video  - माई | Khesari Lal Yadav | Ft : Pakhi Hegde | Maai (Mother) | New Bhojpuri Song 2026",
+   "creator_name": "Khesari Music World",
+   "creator_id": "UCJfeUWkrU4JwIJfP-usd-_w",
+   "creator_followers": 12000000,
+   "published_at": "2026-12-15T01:00:06Z",
+   "duration_seconds": 264,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 2456246,
+    "likes": 172109,
+    "comments": 22543,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "xxscwO4JyFQ",
+   "url": "https://www.youtube.com/shorts/xxscwO4JyFQ",
+   "title": "Dada Trailer | NBK | Kajal Aggarwal | Manchu Manoj | Gopichandh Malineni | Thaman",
+   "creator_name": "Vriddhi Cinemas",
+   "creator_id": "UC6lsO963dMizsl_EC5qAfJQ",
+   "creator_followers": 192000,
+   "published_at": "2026-12-16T13:52:01Z",
+   "duration_seconds": 157,
+   "category": "24",
+   "language": "te",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 5785837,
+    "likes": 79605,
+    "comments": 3822,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "6YJ-BddViLs",
+   "url": "https://www.youtube.com/watch?v=6YJ-BddViLs",
+   "title": "GTA 5 SHORTS LIVE #gaming",
+   "creator_name": "Raajoo Gaming",
+   "creator_id": "UC5guTudGjVnsKjmzt40cb-w",
+   "creator_followers": 293000,
+   "published_at": "2026-12-17T03:45:24Z",
+   "duration_seconds": 3882,
+   "category": "20",
+   "language": "en-US",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 6133828,
+    "likes": 7072,
+    "comments": 2,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "8dxE8azXupM",
+   "url": "https://www.youtube.com/watch?v=8dxE8azXupM",
+   "title": "#Video | गवानावा ना जाईब रे | #Shilpi Raj का आ गया लगन का सबसे ब्लास्ट | Gawanawa Na Jaib Re | #song",
+   "creator_name": "Shilpi Raj Entertainment",
+   "creator_id": "UCetJdoJxdzLUZS9dtnxUjnw",
+   "creator_followers": 368000,
+   "published_at": "2026-12-15T10:42:46Z",
+   "duration_seconds": 201,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 779875,
+    "likes": 3920,
+    "comments": 27,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "hVrK54eWWeM",
+   "url": "https://www.youtube.com/watch?v=hVrK54eWWeM",
+   "title": "KING Trailer • Reaction",
+   "creator_name": "thePJ",
+   "creator_id": "UCbPUDwXjjV7KOYGdz3tLpXw",
+   "creator_followers": 460000,
+   "published_at": "2026-12-15T07:13:19Z",
+   "duration_seconds": 550,
+   "category": "24",
+   "language": "en-IN",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1453821,
+    "likes": 43570,
+    "comments": 4100,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "vHXPd3gc_bo",
+   "url": "https://www.youtube.com/watch?v=vHXPd3gc_bo",
+   "title": "💥🥦Sheru Riya Se Milne Khet Me Pahuncha 💃🏻🤯 Indian Thetft Aura Simulator 🔥💯",
+   "creator_name": "D A B B U 🐼",
+   "creator_id": "UC6hZ4buNA2Cvw9Pf5ta-27w",
+   "creator_followers": 23900,
+   "published_at": "2026-12-16T06:58:43Z",
+   "duration_seconds": 562,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1253648,
+    "likes": 6104,
+    "comments": 30,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "9-qTjmQrDjM",
+   "url": "https://www.youtube.com/shorts/9-qTjmQrDjM",
+   "title": "Gabbar Singh | Hero Ki Horrorine | Govinda | Yashvardhan | Vikram Montrose | Dev Negi | Meggha Bali",
+   "creator_name": "Tips Official",
+   "creator_id": "UCJrDMFOdv1I2k8n9oK_V21w",
+   "creator_followers": 82900000,
+   "published_at": "2026-12-16T09:10:02Z",
+   "duration_seconds": 140,
+   "category": "10",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 8710499,
+    "likes": 53467,
+    "comments": 2201,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "eF5EjCjmI54",
+   "url": "https://www.youtube.com/watch?v=eF5EjCjmI54",
+   "title": "King Shahrukh Khan Trailer REVIEW | Deeksha Sharma",
+   "creator_name": "Filmi Indian",
+   "creator_id": "UCeiAKuJGZrIjYvaq0nMwbJg",
+   "creator_followers": 4780000,
+   "published_at": "2026-12-15T10:30:01Z",
+   "duration_seconds": 252,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1421446,
+    "likes": 23747,
+    "comments": 5608,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "w7EeotcgrPY",
+   "url": "https://www.youtube.com/watch?v=w7EeotcgrPY",
+   "title": "GTA 5 LIVE  #gta5 #shortslive #gaming",
+   "creator_name": "HWC Gamerz",
+   "creator_id": "UCxwvQqPsnA-iUmvFnmR1h4A",
+   "creator_followers": 96900,
+   "published_at": "2026-12-16T19:22:44Z",
+   "duration_seconds": 5721,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 5194289,
+    "likes": 5086,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "78iVnV4HU9Y",
+   "url": "https://www.youtube.com/watch?v=78iVnV4HU9Y",
+   "title": "Straight Up (Music Video) Karan Aujla | Mxrci | Aujla Szn 1",
+   "creator_name": "Karan Aujla",
+   "creator_id": "UC3XBkDeCVXCoCofFgfUZXGw",
+   "creator_followers": 6270000,
+   "published_at": "2026-12-16T12:31:16Z",
+   "duration_seconds": 185,
+   "category": "10",
+   "language": "pa",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 3807216,
+    "likes": 109107,
+    "comments": 7453,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "9ZzusKXElTs",
+   "url": "https://www.youtube.com/watch?v=9ZzusKXElTs",
+   "title": "KING Trailer Review: What NOBODY HAS THE BALLS To Tell You!",
+   "creator_name": "Shan Prasher",
+   "creator_id": "UCVZapV0958xAUsCctF_ED4w",
+   "creator_followers": 599000,
+   "published_at": "2026-12-16T06:00:18Z",
+   "duration_seconds": 1400,
+   "category": "23",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 939244,
+    "likes": 20963,
+    "comments": 3292,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "bZjnxEAA7uo",
+   "url": "https://www.youtube.com/watch?v=bZjnxEAA7uo",
+   "title": "GTA 5 LIVE Gameplay Truck #gta5 #gtav #gaming",
+   "creator_name": "PAJI IS LIVE",
+   "creator_id": "UCDFCpzs71ziH52_FcL2eTNA",
+   "creator_followers": 892000,
+   "published_at": "2026-12-17T03:18:47Z",
+   "duration_seconds": 5275,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 5497571,
+    "likes": 8493,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "wmn-m9V458o",
+   "url": "https://www.youtube.com/watch?v=wmn-m9V458o",
+   "title": "#Video | लहाश | #Amit Ashik & #Srishti Bharti | Lahash | New #Magahi Sad Song",
+   "creator_name": "Amit Ashik Personal",
+   "creator_id": "UCIHr2PL9kGf2g9DOh0YYPMg",
+   "creator_followers": 364000,
+   "published_at": "2026-12-16T01:45:08Z",
+   "duration_seconds": 390,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 323508,
+    "likes": 9381,
+    "comments": 401,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "49gNKtyhHxY",
+   "url": "https://www.youtube.com/watch?v=49gNKtyhHxY",
+   "title": "KING Trailer Detailed Breakdown | Yogi Bolta Hai",
+   "creator_name": "YOGI BOLTA HAI",
+   "creator_id": "UCIihexFQucy1Sm7V7yvL_mA",
+   "creator_followers": 1640000,
+   "published_at": "2026-12-15T14:18:16Z",
+   "duration_seconds": 397,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1430684,
+    "likes": 19761,
+    "comments": 841,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "JzcmdbNHK_o",
+   "url": "https://www.youtube.com/watch?v=JzcmdbNHK_o",
+   "title": "Protect the Bunker to Survive! 😰",
+   "creator_name": "Tyro Gaming",
+   "creator_id": "UCIpN4Y3Pt00Q9KoQMWI77_Q",
+   "creator_followers": 2860000,
+   "published_at": "2026-12-15T14:05:45Z",
+   "duration_seconds": 696,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1065622,
+    "likes": 5051,
+    "comments": 365,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "RGBTpB9HaqU",
+   "url": "https://www.youtube.com/watch?v=RGBTpB9HaqU",
+   "title": "Raushan Rohi New Song | Jelwa Se Chhoot Ke (जेलवा से छुट के) | Shilpi Raj | Ft. Updated Biharan",
+   "creator_name": "Zee Music Bhojpuri",
+   "creator_id": "UC3mMTXPmOZS89QtTbg7ckog",
+   "creator_followers": 8550000,
+   "published_at": "2026-12-15T01:30:03Z",
+   "duration_seconds": 204,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 2827863,
+    "likes": 42437,
+    "comments": 2142,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "ZeYDvQk3iII",
+   "url": "https://www.youtube.com/shorts/ZeYDvQk3iII",
+   "title": "DADA Official Trailer | Nandamuri Balakrishna | Kajal Aggarwal, Thaman S | Balakrishna DADA Trailer ",
+   "creator_name": "Cinema Matters",
+   "creator_id": "UC41whkzwq0NpbjIzgcvcl8A",
+   "creator_followers": 192000,
+   "published_at": "2026-12-16T11:50:35Z",
+   "duration_seconds": 171,
+   "category": "24",
+   "language": "te",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 446388,
+    "likes": 4828,
+    "comments": null,
+    "unavailable": {
+     "comments": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "JMPJ2yflwoI",
+   "url": "https://www.youtube.com/watch?v=JMPJ2yflwoI",
+   "title": "GOOGLE PLAY ARENA WATCHPARTY WITH LoLzZz | DAY 2 | BGMI",
+   "creator_name": "LoLzZz Gaming",
+   "creator_id": "UCI1vyXBgX3bruwvChLMNxjQ",
+   "creator_followers": 2870000,
+   "published_at": "2026-12-16T14:41:23Z",
+   "duration_seconds": 16285,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1100649,
+    "likes": 26597,
+    "comments": 64,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "PGdg8QJ5M6I",
+   "url": "https://www.youtube.com/watch?v=PGdg8QJ5M6I",
+   "title": "छठी हैं मेरे ख्वाजा पिया की | Ajmer Sharif Urs New Qawwali | Nizami Brothers | Khwaja Qawwali",
+   "creator_name": "Bismillah ( بسم الله )",
+   "creator_id": "UC0tH-ouHGtWoNafGTY-qbVQ",
+   "creator_followers": 2530000,
+   "published_at": "2026-12-15T00:30:06Z",
+   "duration_seconds": 833,
+   "category": "10",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 518864,
+    "likes": 3744,
+    "comments": 49,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "blGzDQ79Bts",
+   "url": "https://www.youtube.com/watch?v=blGzDQ79Bts",
+   "title": "Wait… King trailer is actually GOOD?",
+   "creator_name": "BnfTV",
+   "creator_id": "UCUinnqDgIsNFleLdkZKbP-w",
+   "creator_followers": 1560000,
+   "published_at": "2026-12-15T12:48:19Z",
+   "duration_seconds": 483,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 971874,
+    "likes": 25946,
+    "comments": 1966,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "UYgml7DjE1g",
+   "url": "https://www.youtube.com/watch?v=UYgml7DjE1g",
+   "title": "Testing Secret Minecraft Abandoned Myths That Are Actually Real...",
+   "creator_name": "ProBoiz 95",
+   "creator_id": "UCSncGB_s0tuWN-4l-58mmvQ",
+   "creator_followers": 9610000,
+   "published_at": "2026-12-16T12:59:29Z",
+   "duration_seconds": 2585,
+   "category": "20",
+   "language": "en-IN",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1336286,
+    "likes": 29679,
+    "comments": 4326,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "wfYg7Tab7KI",
+   "url": "https://www.youtube.com/watch?v=wfYg7Tab7KI",
+   "title": "MARGAZHI 2026 DAY 2 | Popular Thiruvembavai And Thiruppavai Bakthi songs MARGAZHI",
+   "creator_name": "Emusic Abirami",
+   "creator_id": "UCHgmHSMsLIlYPrqNcNcVlyA",
+   "creator_followers": 1640000,
+   "published_at": "2026-12-16T22:00:29Z",
+   "duration_seconds": 291,
+   "category": "10",
+   "language": "ta",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 139997,
+    "likes": 880,
+    "comments": 16,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "7hqNyRs2w34",
+   "url": "https://www.youtube.com/watch?v=7hqNyRs2w34",
+   "title": "King Trailer REVIEW | Suraj Kumar ",
+   "creator_name": "Suraj Kumar",
+   "creator_id": "UCd5Os4gT74gxngzUYqGUzzg",
+   "creator_followers": 1100000,
+   "published_at": "2026-12-15T10:46:24Z",
+   "duration_seconds": 505,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 762114,
+    "likes": 25826,
+    "comments": 2546,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "9c3j7cU8h5o",
+   "url": "https://www.youtube.com/watch?v=9c3j7cU8h5o",
+   "title": "[LIVE] Google Play Arena | BGMI Finals - Day 2",
+   "creator_name": "NODWIN Gaming",
+   "creator_id": "UCbgq4Y6WypFnBBzrBDgR0zA",
+   "creator_followers": 750000,
+   "published_at": "2026-12-16T14:38:30Z",
+   "duration_seconds": 18834,
+   "category": "20",
+   "language": "en",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1004245,
+    "likes": 11776,
+    "comments": 90,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "6Zhaia1bPtc",
+   "url": "https://www.youtube.com/shorts/6Zhaia1bPtc",
+   "title": "#Video - जाड़ा में बनाई ले भतार - #Ashish Yadav , #Khushi Kakkar का जाड़ा स्पेशल गाना - #Magahi Song",
+   "creator_name": "Magadh Records",
+   "creator_id": "UCR-oyQDztoKZwR1NsBCkv-g",
+   "creator_followers": 11300,
+   "published_at": "2026-12-14T09:45:28Z",
+   "duration_seconds": 157,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1149196,
+    "likes": 38690,
+    "comments": 1888,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "S8wV2RQeNJ0",
+   "url": "https://www.youtube.com/watch?v=S8wV2RQeNJ0",
+   "title": "Jhimma 3 | Official Trailer | 1 January 2027 | Hemant Dhome | Siddharth Chandekar | Amey Wagh",
+   "creator_name": "Chalchitra Mandalee",
+   "creator_id": "UCDs3ytYKfSBTwCv2vv0BVLQ",
+   "creator_followers": 23800,
+   "published_at": "2026-12-16T13:29:54Z",
+   "duration_seconds": 211,
+   "category": "24",
+   "language": "en-IN",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 450774,
+    "likes": 4060,
+    "comments": 119,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "uAscK317TYY",
+   "url": "https://www.youtube.com/watch?v=uAscK317TYY",
+   "title": "🤯🍫 Shinchan Ne KitKat Chocolate Hag Diya 😂💩 | Indian Theft Auto Simulator 🔥",
+   "creator_name": "Kapil Gamer",
+   "creator_id": "UCH1m3JQd6duluRk6d-luGjw",
+   "creator_followers": 454000,
+   "published_at": "2026-12-16T02:04:26Z",
+   "duration_seconds": 801,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 528369,
+    "likes": 1237,
+    "comments": 7,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "lBu_Tcs2wIQ",
+   "url": "https://www.youtube.com/shorts/lBu_Tcs2wIQ",
+   "title": "EETHA - Ganaraya (Official Video) Shraddha Kapoor | Ajay-Atul, Ajay Gogavale",
+   "creator_name": "Universal Music India",
+   "creator_id": "UCye6Oz0mg46S362LwARGVcA",
+   "creator_followers": 17000000,
+   "published_at": "2026-12-16T05:42:01Z",
+   "duration_seconds": 105,
+   "category": "10",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 311533,
+    "likes": 2167,
+    "comments": 79,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "iR4BZa1fneQ",
+   "url": "https://www.youtube.com/watch?v=iR4BZa1fneQ",
+   "title": "Anna From Mexico Official Trailer | Daali Dhananjaya | Reeshma | Shankar Guru | Vasuki Vaibhav",
+   "creator_name": "Anand Audio",
+   "creator_id": "UCLtCejNl8eAg4PO_9lf2TIg",
+   "creator_followers": 14700000,
+   "published_at": "2026-12-14T14:15:03Z",
+   "duration_seconds": 187,
+   "category": "24",
+   "language": "kn",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1434315,
+    "likes": 33899,
+    "comments": 1356,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "-0O-j9GzL1Y",
+   "url": "https://www.youtube.com/watch?v=-0O-j9GzL1Y",
+   "title": "I LOGGED INTO GAMES THAT EVERYONE FORGOT ABOUT IN ROBLOX !!",
+   "creator_name": "Shivang Mini",
+   "creator_id": "UCUgA8t4DaUt50fvL79oF5wA",
+   "creator_followers": 2480000,
+   "published_at": "2026-12-16T08:39:50Z",
+   "duration_seconds": 1095,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 804085,
+    "likes": 8426,
+    "comments": 4389,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "otXo9mZ5crA",
+   "url": "https://www.youtube.com/watch?v=otXo9mZ5crA",
+   "title": "Lehnga Wali (video song लहंगा वाली/new haryanvi songs/vishal Mewati|Satpal padheni Sandhya choudhary",
+   "creator_name": "Geet Mewati",
+   "creator_id": "UCZodJZRZMJmgnq_Nih6vCEw",
+   "creator_followers": 417000,
+   "published_at": "2026-12-11T08:41:28Z",
+   "duration_seconds": 214,
+   "category": "10",
+   "language": "en",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 316367,
+    "likes": 6953,
+    "comments": 38,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "L0Yj7Gbp0VQ",
+   "url": "https://www.youtube.com/watch?v=L0Yj7Gbp0VQ",
+   "title": "King Trailer is Shocking!",
+   "creator_name": "FlickVerse",
+   "creator_id": "UCo5C_QyORRvumZuTalhaazA",
+   "creator_followers": 557000,
+   "published_at": "2026-12-15T11:19:07Z",
+   "duration_seconds": 659,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1227757,
+    "likes": 27764,
+    "comments": 1653,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "klcypAgStUM",
+   "url": "https://www.youtube.com/watch?v=klcypAgStUM",
+   "title": "Flatbed Truck Mcqueen | Transportation with Truck - Pothole vs Car # - BeamNG.Drive",
+   "creator_name": "Feed BNG",
+   "creator_id": "UCgieH8GTdibpcctp_saLHrA",
+   "creator_followers": 22000,
+   "published_at": "2026-12-16T02:00:29Z",
+   "duration_seconds": 374,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1160869,
+    "likes": 11670,
+    "comments": 714,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "N7MrvxqYbkM",
+   "url": "https://www.youtube.com/watch?v=N7MrvxqYbkM",
+   "title": "गुरुवार के दिन अपने घर में ये सुंदरकाण्ड पाठ चलाकर रख देना सभी दुःख दर्द सभी परेशानी जड़ से खत्म",
+   "creator_name": "Sunder Path",
+   "creator_id": "UC6jvtQHxJv75ahPZ1SADNDA",
+   "creator_followers": 138000,
+   "published_at": "2026-12-16T23:00:33Z",
+   "duration_seconds": 3178,
+   "category": "10",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 68791,
+    "likes": 932,
+    "comments": 68,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "5YC5u89g6Q0",
+   "url": "https://www.youtube.com/watch?v=5YC5u89g6Q0",
+   "title": "KING Trailer Review",
+   "creator_name": "PJ Explained",
+   "creator_id": "UCWkHlUiYLeRSIMP8yM7rxxg",
+   "creator_followers": 2720000,
+   "published_at": "2026-12-15T10:27:46Z",
+   "duration_seconds": 685,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 954242,
+    "likes": 20848,
+    "comments": 1401,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "-OfxOshSqFU",
+   "url": "https://www.youtube.com/watch?v=-OfxOshSqFU",
+   "title": "Sheru Lost His Little Sheru Forever 😭💔 | Emotional Last Journey",
+   "creator_name": "VoltGG Gamer ",
+   "creator_id": "UC1l8FalwZIoohVw7MX-d-HA",
+   "creator_followers": 3550,
+   "published_at": "2026-12-15T05:30:29Z",
+   "duration_seconds": 645,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1023799,
+    "likes": 4163,
+    "comments": 25,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "US72lQQhOFg",
+   "url": "https://www.youtube.com/watch?v=US72lQQhOFg",
+   "title": "New Song 2026 | New Hindi Song | Tere Bina  Sanam | Emran Hashmi | Kriti Sanon | New Song",
+   "creator_name": "Prakash Jojawar",
+   "creator_id": "UCigy0uZUtH6V2PAYHftQ4Qg",
+   "creator_followers": 559000,
+   "published_at": "2026-12-15T02:56:21Z",
+   "duration_seconds": 277,
+   "category": "10",
+   "language": "en",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1558595,
+    "likes": 3271,
+    "comments": 35,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "QucwRYNIZLo",
+   "url": "https://www.youtube.com/watch?v=QucwRYNIZLo",
+   "title": "Riya & Priya Ne Jack & Franklin Ko Diya Dhokha ❤️_🩹😭 Sheru",
+   "creator_name": "Arpitz",
+   "creator_id": "UC5O4Xz5aDiusgMaT69Brnkw",
+   "creator_followers": 1300,
+   "published_at": "2026-12-15T12:00:20Z",
+   "duration_seconds": 684,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 590151,
+    "likes": 2222,
+    "comments": 5,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "MRXhWeQGego",
+   "url": "https://www.youtube.com/watch?v=MRXhWeQGego",
+   "title": "Bro life - Lyrical | January 12 Vidudala | Venkatesh, Nandamuri Kalyan Ram|GV Prakash Kumar, Anantha",
+   "creator_name": "Zee Music South",
+   "creator_id": "UCLsSLka8jODBozvi5VTQeaQ",
+   "creator_followers": 6750000,
+   "published_at": "2026-12-14T10:35:03Z",
+   "duration_seconds": 197,
+   "category": "10",
+   "language": "te",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 12227255,
+    "likes": 85790,
+    "comments": 1622,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "I4TWaE4T82E",
+   "url": "https://www.youtube.com/shorts/I4TWaE4T82E",
+   "title": "Doomsday Is Tomorrow",
+   "creator_name": "IndiaMarvel",
+   "creator_id": "UCah9jr4Ehlrt4Wv-q-CgJkg",
+   "creator_followers": 3000000,
+   "published_at": "2026-12-16T14:33:17Z",
+   "duration_seconds": 26,
+   "category": "1",
+   "language": "te",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 691751,
+    "likes": 14259,
+    "comments": 854,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "5NUh8ZQcDSQ",
+   "url": "https://www.youtube.com/watch?v=5NUh8ZQcDSQ",
+   "title": "Evolving from POOR to MILLIONAIRE Water Mansion..",
+   "creator_name": "Carry Depie",
+   "creator_id": "UClqifC6Nd7v-IfTqce4k62A",
+   "creator_followers": 5010000,
+   "published_at": "2026-12-15T12:13:48Z",
+   "duration_seconds": 1164,
+   "category": "20",
+   "language": "hi",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1358102,
+    "likes": 10713,
+    "comments": 648,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "z0QR5p76dsI",
+   "url": "https://www.youtube.com/watch?v=z0QR5p76dsI",
+   "title": "Pramod Premi Yadav | देवरवा देखल चाहता | Devarwa Dekhal Chahta | New Bhojpuri Song 2026",
+   "creator_name": "Saregama Hum Bhojpuri",
+   "creator_id": "UC0J8BQahplvTY6LjlnLf_NQ",
+   "creator_followers": 19900000,
+   "published_at": "2026-12-16T01:30:06Z",
+   "duration_seconds": 185,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 437025,
+    "likes": 8134,
+    "comments": 277,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "H_oyJ1yicuI",
+   "url": "https://www.youtube.com/shorts/H_oyJ1yicuI",
+   "title": "Moonwalk 16 Yogi Babu Characters Teaser | AR Rahman | Prabhudeva | Manoj NS",
+   "creator_name": "Behindwoods TV",
+   "creator_id": "UC8md0UEGj7UbjcZtMjBVrgQ",
+   "creator_followers": 20900000,
+   "published_at": "2026-12-16T10:30:06Z",
+   "duration_seconds": 92,
+   "category": "24",
+   "language": "ta",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 635845,
+    "likes": 5625,
+    "comments": 88,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "fvYX8lFHVC0",
+   "url": "https://www.youtube.com/watch?v=fvYX8lFHVC0",
+   "title": "We Got Adopted By Dr. Doom in Minecraft..",
+   "creator_name": "Karry Kraft",
+   "creator_id": "UCW3Ms3ZxVaZUniP-HifWCDg",
+   "creator_followers": 1840000,
+   "published_at": "2026-12-16T11:43:21Z",
+   "duration_seconds": 722,
+   "category": "20",
+   "language": "en-IN",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 698139,
+    "likes": 6966,
+    "comments": 320,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "u_KNEvOQuSk",
+   "url": "https://www.youtube.com/watch?v=u_KNEvOQuSk",
+   "title": "#Video | सुगनवा (निर्गुण) | #Ankush Raja | Suganwa | New Bhojpuri Nirgun Song",
+   "creator_name": "Ankush Raja Official",
+   "creator_id": "UC05cEmAqCtRwIWwncV2gx2Q",
+   "creator_followers": 9030000,
+   "published_at": "2026-12-15T01:23:49Z",
+   "duration_seconds": 249,
+   "category": "10",
+   "language": "bh",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 514797,
+    "likes": 19202,
+    "comments": 731,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "spDPWK5_qvg",
+   "url": "https://www.youtube.com/shorts/spDPWK5_qvg",
+   "title": "3d cinema dekha || Trailer || Maadhia Comedy",
+   "creator_name": "utkal cartoonworld",
+   "creator_id": "UCGE-L0dJpos3ut0N96H75Jw",
+   "creator_followers": 10400000,
+   "published_at": "2026-12-15T01:30:15Z",
+   "duration_seconds": 122,
+   "category": "23",
+   "language": "or",
+   "discovered_via": "youtube_most_popular_IN",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 342409,
+    "likes": 6090,
+    "comments": 43,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "XBLN4iUxaY4",
+   "url": "https://www.youtube.com/shorts/XBLN4iUxaY4",
+   "title": "​Vermicompost Business: एक छोटी सी गलती और सारा मुनाफा खत्म! 📉",
+   "creator_name": "Business Story AI",
+   "creator_id": "UClIzH6csdy4WqaM8J7DcOcw",
+   "creator_followers": 492,
+   "published_at": "2026-12-10T09:44:20Z",
+   "duration_seconds": 121,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 380165,
+    "likes": 4204,
+    "comments": 6,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "ejHpUgGuRC4",
+   "url": "https://www.youtube.com/shorts/ejHpUgGuRC4",
+   "title": "This Bihari Genius Made Crores In London 💸🇬🇧",
+   "creator_name": "Lucky Rathod",
+   "creator_id": "UC-Ix_Ljwh7rPQvRp3-DhpxQ",
+   "creator_followers": 9060,
+   "published_at": "2026-12-04T01:30:27Z",
+   "duration_seconds": 40,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 452971,
+    "likes": null,
+    "comments": 23,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "RBkjPXOCevE",
+   "url": "https://www.youtube.com/shorts/RBkjPXOCevE",
+   "title": "Ladke Soft Ho Gye🫠💯Ft. @rajshamani #short #rajshamani",
+   "creator_name": "Origine Talk",
+   "creator_id": "UCPWx99X7MRh0bvTKRgjsDOA",
+   "creator_followers": 5820,
+   "published_at": "2026-12-14T14:29:15Z",
+   "duration_seconds": 18,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 471805,
+    "likes": null,
+    "comments": 212,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "8WUB2mQih28",
+   "url": "https://www.youtube.com/shorts/8WUB2mQih28",
+   "title": "Healthy Rahna Hai🔥💯Ft. @rajshamani #short #rajshamani",
+   "creator_name": "Orivox Talk ",
+   "creator_id": "UCe6NSvVC-C9H89t8cP6l6FA",
+   "creator_followers": 1250,
+   "published_at": "2026-12-13T15:45:56Z",
+   "duration_seconds": 22,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 395919,
+    "likes": null,
+    "comments": 55,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "E9umZKILQ8A",
+   "url": "https://www.youtube.com/shorts/E9umZKILQ8A",
+   "title": "Don't get too happy too soon #shortsfeed​ #viralvideo​ #tranding​ #business​ #millionairemindset​",
+   "creator_name": "Akash Speaks",
+   "creator_id": "UCQrZffB5G47EOPTWE_BQX8g",
+   "creator_followers": 102000,
+   "published_at": "2026-12-12T09:47:27Z",
+   "duration_seconds": 46,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 359827,
+    "likes": null,
+    "comments": 2,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "eXbinbzlvIA",
+   "url": "https://www.youtube.com/shorts/eXbinbzlvIA",
+   "title": "Somali Pirates Ko Is Japanese Boss Ne Job Kyu Di? 🚢 #Ravate",
+   "creator_name": "Ravate",
+   "creator_id": "UCJe7zYL2b7mMhtsODdV52gA",
+   "creator_followers": 32200,
+   "published_at": "2026-12-06T07:30:17Z",
+   "duration_seconds": 75,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 264025,
+    "likes": 10246,
+    "comments": 129,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "G2BXh2kb4sM",
+   "url": "https://www.youtube.com/shorts/G2BXh2kb4sM",
+   "title": "Mujhe Akele Rahna Sikha Do❤️‍🩹🥹💯Ft. @rajshamani #short #rajshamani",
+   "creator_name": "Origine Talk",
+   "creator_id": "UCPWx99X7MRh0bvTKRgjsDOA",
+   "creator_followers": 5820,
+   "published_at": "2026-12-10T13:44:27Z",
+   "duration_seconds": 18,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 322683,
+    "likes": null,
+    "comments": 20,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "XJE0i46JeoI",
+   "url": "https://www.youtube.com/shorts/XJE0i46JeoI",
+   "title": "Bina Loan Khali Chhat, 3 Dhandhe = ₹1.10 Lakh/Month 🤯 #shorts #viral #stixio",
+   "creator_name": "Stixio",
+   "creator_id": "UCu3GdZfaiyVuZnLM5RY6Mhw",
+   "creator_followers": 2070,
+   "published_at": "2026-12-12T04:45:17Z",
+   "duration_seconds": 69,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 265772,
+    "likes": 8013,
+    "comments": 37,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "IbVkzvZlNTA",
+   "url": "https://www.youtube.com/shorts/IbVkzvZlNTA",
+   "title": "₹550 Cr की Business चाल  #facts #motivation #hindi",
+   "creator_name": "Hardik.Explains",
+   "creator_id": "UCUq5JgBQIEkKQcmfsuPVQQw",
+   "creator_followers": 4920,
+   "published_at": "2026-12-10T13:26:08Z",
+   "duration_seconds": 103,
+   "category": "1",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 145651,
+    "likes": 2682,
+    "comments": 10,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "oZdv-i6NH2c",
+   "url": "https://www.youtube.com/shorts/oZdv-i6NH2c",
+   "title": "Paper Dissolves in Water… But This Woman Turned Waste Paper Into Leak-Proof Bottles🔥 #shorts",
+   "creator_name": "Shubham Rajput",
+   "creator_id": "UCC2h4vSa09bIhqam0zAqlFQ",
+   "creator_followers": 88800,
+   "published_at": "2026-12-11T12:30:38Z",
+   "duration_seconds": 100,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 136084,
+    "likes": null,
+    "comments": 5,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "K8ZMBuShXvs",
+   "url": "https://www.youtube.com/shorts/K8ZMBuShXvs",
+   "title": "Ye Company Colors Nahi Banati, Par Crores Kamati Hai! 🎨💰#shorts #HindiFacts #ViralShorts#viraldesai",
+   "creator_name": "Bizopsy",
+   "creator_id": "UCvT0jJKrc5pOTGa_B-k0WMQ",
+   "creator_followers": 149000,
+   "published_at": "2026-12-04T08:43:24Z",
+   "duration_seconds": 94,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 125042,
+    "likes": 2395,
+    "comments": 27,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "7o7cgMrpqSk",
+   "url": "https://www.youtube.com/shorts/7o7cgMrpqSk",
+   "title": "How CHIK Shampoo Turned Empty Packets Into a Business Opportunity #Shorts",
+   "creator_name": "Bizruv - Business & Secrets ",
+   "creator_id": "UCucHEW6mBnBTzN-0S_mGp2g",
+   "creator_followers": 490,
+   "published_at": "2026-12-15T11:30:24Z",
+   "duration_seconds": 84,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 113029,
+    "likes": 1399,
+    "comments": 4,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "GmnLjoYpOW0",
+   "url": "https://www.youtube.com/shorts/GmnLjoYpOW0",
+   "title": "इसने कभी सोचा भी नहीं होगा कि इसके साथ कुछ ऐसा होगा। #shorts #tranding #viral #millionairemindset",
+   "creator_name": "Akash Speaks",
+   "creator_id": "UCQrZffB5G47EOPTWE_BQX8g",
+   "creator_followers": 102000,
+   "published_at": "2026-12-14T09:39:43Z",
+   "duration_seconds": 43,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 114461,
+    "likes": null,
+    "comments": 9,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "3CV_RsRSF10",
+   "url": "https://www.youtube.com/shorts/3CV_RsRSF10",
+   "title": "Donald Trump Ne 8 Bakriyan Kyu Khareedi? 🤯 #Ravate",
+   "creator_name": "Ravate",
+   "creator_id": "UCJe7zYL2b7mMhtsODdV52gA",
+   "creator_followers": 32200,
+   "published_at": "2026-12-12T12:30:06Z",
+   "duration_seconds": 72,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 84548,
+    "likes": 2498,
+    "comments": 29,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "5-hhFGeldgk",
+   "url": "https://www.youtube.com/shorts/5-hhFGeldgk",
+   "title": "Paani Bechkar ₹7,000 Crore Ki Company Kaise Bani 😳",
+   "creator_name": "Kabir Documentaries ",
+   "creator_id": "UC09prdG6fdy46wILLOCddTA",
+   "creator_followers": 28400,
+   "published_at": "2026-12-03T12:30:04Z",
+   "duration_seconds": 83,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 91545,
+    "likes": 1487,
+    "comments": 4,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "zi0eF91bkS8",
+   "url": "https://www.youtube.com/shorts/zi0eF91bkS8",
+   "title": "90% Log Kuch Nahi Karte📉💯Ft. @rajshamani #short #rajshamani",
+   "creator_name": "Origine Talk",
+   "creator_id": "UCPWx99X7MRh0bvTKRgjsDOA",
+   "creator_followers": 5820,
+   "published_at": "2026-12-13T15:44:09Z",
+   "duration_seconds": 21,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 78854,
+    "likes": null,
+    "comments": 2,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "czuZL8u4f6Y",
+   "url": "https://www.youtube.com/shorts/czuZL8u4f6Y",
+   "title": "मेहंदी लगाकर साल के ₹35 लाख 😳 | जयपुर की प्रिया का बिज़नेस",
+   "creator_name": "Vyapaar Nama",
+   "creator_id": "UC63pEKQnLrADtw6CJjOQGgQ",
+   "creator_followers": 4510,
+   "published_at": "2026-12-13T00:43:03Z",
+   "duration_seconds": 157,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 57321,
+    "likes": 2020,
+    "comments": 11,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "dA_r9VKoFrM",
+   "url": "https://www.youtube.com/shorts/dA_r9VKoFrM",
+   "title": "Nokia Ko Africa Mein Kisne Haraya? Apple Nahi! #Ravate",
+   "creator_name": "Ravate",
+   "creator_id": "UCJe7zYL2b7mMhtsODdV52gA",
+   "creator_followers": 32200,
+   "published_at": "2026-12-09T03:40:18Z",
+   "duration_seconds": 62,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 59661,
+    "likes": 1225,
+    "comments": 20,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "hY4mpBgZtRY",
+   "url": "https://www.youtube.com/shorts/hY4mpBgZtRY",
+   "title": "8 लाख का दान… 2 करोड़ का फायदा! 😱 #facts #shorts",
+   "creator_name": "Kadir Khan01",
+   "creator_id": "UCsFmz7Cg3C2hRS58okpyauA",
+   "creator_followers": 11400,
+   "published_at": "2026-12-07T06:16:34Z",
+   "duration_seconds": 124,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 56673,
+    "likes": null,
+    "comments": 3,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "9nppAUnpxm0",
+   "url": "https://www.youtube.com/shorts/9nppAUnpxm0",
+   "title": "कंप्यूटर रिपेयर की छोटी दुकान से ₹52 लाख साल 😳 | एक आइडिया ने सब बदल दिया",
+   "creator_name": "Vyapaar Nama",
+   "creator_id": "UC63pEKQnLrADtw6CJjOQGgQ",
+   "creator_followers": 4510,
+   "published_at": "2026-12-12T00:41:33Z",
+   "duration_seconds": 166,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 48713,
+    "likes": 1726,
+    "comments": 4,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "Yv3Oq5HwSwE",
+   "url": "https://www.youtube.com/shorts/Yv3Oq5HwSwE",
+   "title": "India में ये 80% Margin वाला Food Business लगभग कोई नहीं कर रहा है! 🍫🍦#businessideas #startupindia",
+   "creator_name": "Dinesh Kumawat",
+   "creator_id": "UCsj6qi8EmDeNInXA94EUDCg",
+   "creator_followers": 32400,
+   "published_at": "2026-12-14T14:32:02Z",
+   "duration_seconds": 48,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 45049,
+    "likes": 1339,
+    "comments": 132,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "mfTQ7ZMNzJk",
+   "url": "https://www.youtube.com/shorts/mfTQ7ZMNzJk",
+   "title": "Ameero ke Shauk, Fitness ka dhanda!? #shorts #shortvideo #fitnessbusiness #entrepreneurship",
+   "creator_name": "Sanchit Kallamundkur",
+   "creator_id": "UCNGODI7NLqW4qutFXLAXGjg",
+   "creator_followers": 406,
+   "published_at": "2026-12-11T08:08:02Z",
+   "duration_seconds": 74,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 37190,
+    "likes": 667,
+    "comments": 7,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "jDowkY2H4Wc",
+   "url": "https://www.youtube.com/shorts/jDowkY2H4Wc",
+   "title": "₹500 Ka Kaam Free Karke Mechanic Ne ₹1.60 Lakh/Month Kaise Kamaya? 🔧💸 #shorts #viral #stixio #busine",
+   "creator_name": "Stixio",
+   "creator_id": "UCu3GdZfaiyVuZnLM5RY6Mhw",
+   "creator_followers": 2070,
+   "published_at": "2026-12-11T04:45:15Z",
+   "duration_seconds": 66,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 47241,
+    "likes": 1114,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "5lLE_GlVEQM",
+   "url": "https://www.youtube.com/shorts/5lLE_GlVEQM",
+   "title": "Africa Ka Sabse Ameer Shehar Kangaal Hone Wala Hai! 🚨 #Ravate",
+   "creator_name": "Ravate",
+   "creator_id": "UCJe7zYL2b7mMhtsODdV52gA",
+   "creator_followers": 32200,
+   "published_at": "2026-12-16T10:30:23Z",
+   "duration_seconds": 97,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 31796,
+    "likes": 1864,
+    "comments": 10,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "fKjDphhmuUE",
+   "url": "https://www.youtube.com/shorts/fKjDphhmuUE",
+   "title": "India Turns Used Cooking Oil Into Airplane Fuel ⛽😲",
+   "creator_name": "Lucky Rathod",
+   "creator_id": "UC-Ix_Ljwh7rPQvRp3-DhpxQ",
+   "creator_followers": 9060,
+   "published_at": "2026-12-15T14:37:08Z",
+   "duration_seconds": 56,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 33544,
+    "likes": null,
+    "comments": 10,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "3dneLDZ8sE4",
+   "url": "https://www.youtube.com/watch?v=3dneLDZ8sE4",
+   "title": "Why Did Barbeque Nation Fail? Unlimited Buffet Ka Asli Sach | Business case study",
+   "creator_name": "Saanjh Explanation",
+   "creator_id": "UCgwdklhAYDH8afzaM-0jDJw",
+   "creator_followers": 4830,
+   "published_at": "2026-12-05T14:05:26Z",
+   "duration_seconds": 1149,
+   "category": "27",
+   "language": "en-US",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 5687143,
+    "likes": 11085,
+    "comments": 628,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "tTuQeXeMbug",
+   "url": "https://www.youtube.com/watch?v=tTuQeXeMbug",
+   "title": "A Poor Boy's Revenge on Mukesh Ambani | JIO vs AIRTEL story  | Business CASE STUDY | ANIMONEY |",
+   "creator_name": "AniMoney",
+   "creator_id": "UCa3SumhkKZRz6KymwxpZsPg",
+   "creator_followers": 15600,
+   "published_at": "2026-12-03T12:57:18Z",
+   "duration_seconds": 1312,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1904953,
+    "likes": 5384,
+    "comments": 262,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "XPi3rz6e7Tw",
+   "url": "https://www.youtube.com/watch?v=XPi3rz6e7Tw",
+   "title": "Why Is Dyson So Crazy? | The Engineering Genius Behind a Billion-Dollar Brand",
+   "creator_name": "Think School",
+   "creator_id": "UCKZozRVHRYsYHGEyNKuhhdA",
+   "creator_followers": 6650000,
+   "published_at": "2026-12-07T15:32:41Z",
+   "duration_seconds": 1170,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1209006,
+    "likes": 14660,
+    "comments": 309,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "o3nCzBEqWjI",
+   "url": "https://www.youtube.com/watch?v=o3nCzBEqWjI",
+   "title": "OYO Case Study: ₹23,000 Crore Valuation! IPO Review | CA Rahul Malodia",
+   "creator_name": "CA Rahul Malodia",
+   "creator_id": "UCPgfM-dk3XAb4T3DtT6Nwsw",
+   "creator_followers": 6970000,
+   "published_at": "2026-12-12T10:07:01Z",
+   "duration_seconds": 1527,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 468790,
+    "likes": 3887,
+    "comments": 175,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "kBPJUUZ3KhY",
+   "url": "https://www.youtube.com/watch?v=kBPJUUZ3KhY",
+   "title": "NVIDIA कैसे करती है ₹7,000 करोड़/Day का Profit? Case Study | CA Rahul Malodia",
+   "creator_name": "CA Rahul Malodia",
+   "creator_id": "UCPgfM-dk3XAb4T3DtT6Nwsw",
+   "creator_followers": 6970000,
+   "published_at": "2026-12-04T14:00:12Z",
+   "duration_seconds": 1583,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 496543,
+    "likes": 5564,
+    "comments": 128,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "24b2QTJgG2Q",
+   "url": "https://www.youtube.com/watch?v=24b2QTJgG2Q",
+   "title": "₹50 में Unlimited Panipuri 😱 फिर भी ठेले वाले की कमाई लाखों में कैसे? | Business Case Study",
+   "creator_name": "FinanceVero",
+   "creator_id": "UCN0xk8yw5ZaYxMpoLT-BY5g",
+   "creator_followers": 741,
+   "published_at": "2026-12-10T11:12:11Z",
+   "duration_seconds": 617,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 508809,
+    "likes": null,
+    "comments": 63,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "zNo2k37QHnk",
+   "url": "https://www.youtube.com/watch?v=zNo2k37QHnk",
+   "title": "शादी में Unlimited खाना, फिर भी Profit कैसे? | Business Case Study",
+   "creator_name": "Vyapar Unfold",
+   "creator_id": "UCuVqqS77x1vA6k9t7rTgkcA",
+   "creator_followers": 752,
+   "published_at": "2026-12-05T05:40:41Z",
+   "duration_seconds": 716,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 493892,
+    "likes": null,
+    "comments": 61,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "68u3pth5og8",
+   "url": "https://www.youtube.com/watch?v=68u3pth5og8",
+   "title": "चोर बाजार का छुपा हुआ खेल | The Economics of चोर बाजार | Business Case Study",
+   "creator_name": "Ani Explainer Hindi",
+   "creator_id": "UCFGjZVRPYVGfJzdOSrUzrdQ",
+   "creator_followers": 16100,
+   "published_at": "2026-12-10T08:31:07Z",
+   "duration_seconds": 1057,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 661412,
+    "likes": 818,
+    "comments": 20,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "zpxoeTDMmXQ",
+   "url": "https://www.youtube.com/watch?v=zpxoeTDMmXQ",
+   "title": "How Poor Vegetable Sellers Defeated Mukesh Ambani |  RELIANCE FRESH | BUSINESS CASE STUDY | ANIMONEY",
+   "creator_name": "AniMoney",
+   "creator_id": "UCa3SumhkKZRz6KymwxpZsPg",
+   "creator_followers": 15600,
+   "published_at": "2026-12-10T12:57:10Z",
+   "duration_seconds": 1145,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 294656,
+    "likes": 1168,
+    "comments": 89,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "XhunCKYAdR8",
+   "url": "https://www.youtube.com/watch?v=XhunCKYAdR8",
+   "title": "केबल वाला कैसे खत्म हुआ ? | Business Case Study",
+   "creator_name": "Hindi Upgrade",
+   "creator_id": "UCrfLVQ_D12S7xXKIG0nkrlw",
+   "creator_followers": 630,
+   "published_at": "2026-12-11T10:34:33Z",
+   "duration_seconds": 1118,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 428144,
+    "likes": 932,
+    "comments": 126,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "wvO0E8XIbGk",
+   "url": "https://www.youtube.com/watch?v=wvO0E8XIbGk",
+   "title": "Mumbai कैसे बना India का सबसे Powerful Business Hub? Case Study | CA Rahul Malodia",
+   "creator_name": "CA Rahul Malodia",
+   "creator_id": "UCPgfM-dk3XAb4T3DtT6Nwsw",
+   "creator_followers": 6970000,
+   "published_at": "2026-12-14T14:00:13Z",
+   "duration_seconds": 1539,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 198288,
+    "likes": 3130,
+    "comments": 208,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "y_nJ0iXIfW8",
+   "url": "https://www.youtube.com/watch?v=y_nJ0iXIfW8",
+   "title": "Outside Japanese, Inside Chinese? 😱 Sony vs TCL Case Study | By Sahil Verma",
+   "creator_name": "Live Hindi Facts",
+   "creator_id": "UCb_2aQH7ZcW8tvlnJvjW8rQ",
+   "creator_followers": 1030000,
+   "published_at": "2026-12-14T12:35:33Z",
+   "duration_seconds": 1031,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 214893,
+    "likes": 1341,
+    "comments": 102,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "1h8pgOjMYDM",
+   "url": "https://www.youtube.com/shorts/1h8pgOjMYDM",
+   "title": "From Wasting Milk to an ₹80 Crore Sweet Brand 😲 #shorts #business",
+   "creator_name": "Bs Stories",
+   "creator_id": "UCKphO7_fAS7OFQiWINdjPWA",
+   "creator_followers": 4130,
+   "published_at": "2026-12-14T03:41:28Z",
+   "duration_seconds": 79,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1470354,
+    "likes": 11858,
+    "comments": 27,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "-3NEAikksVQ",
+   "url": "https://www.youtube.com/shorts/-3NEAikksVQ",
+   "title": "5 हज़ार से 13 लाख महीना, बस पैसे लेने का तरीका बदला",
+   "creator_name": "Vyapaar Nama",
+   "creator_id": "UC63pEKQnLrADtw6CJjOQGgQ",
+   "creator_followers": 4510,
+   "published_at": "2026-12-08T03:06:25Z",
+   "duration_seconds": 159,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 556689,
+    "likes": 14719,
+    "comments": 35,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "0aKcLaZTTsM",
+   "url": "https://www.youtube.com/shorts/0aKcLaZTTsM",
+   "title": "The Untold Struggle of the Man Who Changed Indian Business Forever 😱 | Dhirubhai Ambani #history",
+   "creator_name": "Creatorarif ",
+   "creator_id": "UCK9CYeY8KoUpWCm72-vwdew",
+   "creator_followers": 38700,
+   "published_at": "2026-12-09T03:31:14Z",
+   "duration_seconds": 154,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 441839,
+    "likes": null,
+    "comments": 23,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "9Q3vHItgbdk",
+   "url": "https://www.youtube.com/shorts/9Q3vHItgbdk",
+   "title": "Born Blind, Built a 500 Crore Empire! 😱🔥 | The Story of Srikanth Bolla #shorts",
+   "creator_name": "Cinema bandi",
+   "creator_id": "UCZA5_aejg5wFGmAUqrEy58g",
+   "creator_followers": 11900,
+   "published_at": "2026-12-07T11:30:18Z",
+   "duration_seconds": 177,
+   "category": "24",
+   "language": "te",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 481280,
+    "likes": 14406,
+    "comments": 150,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "bnlxj3HAKag",
+   "url": "https://www.youtube.com/shorts/bnlxj3HAKag",
+   "title": "19 साल की लड़की ने कर दिखाया! 1st Attempt में SELECTION | HSSC Group C Clerk ₹35,000 Salary 😱😱😱😱😱😱😱😱",
+   "creator_name": "Babita_mam_motivation",
+   "creator_id": "UCcNw0i405Su4v4ncc0ZUv6A",
+   "creator_followers": 13400,
+   "published_at": "2026-12-11T06:35:33Z",
+   "duration_seconds": 42,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 479427,
+    "likes": 8223,
+    "comments": 33,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "ReqlwJwo-Ys",
+   "url": "https://www.youtube.com/shorts/ReqlwJwo-Ys",
+   "title": "जिस जमीन पर पत्थर थे, उसी ने करोड़पति बना दिया! 😱 #shorts",
+   "creator_name": "Kadir Khan01",
+   "creator_id": "UCsFmz7Cg3C2hRS58okpyauA",
+   "creator_followers": 11400,
+   "published_at": "2026-12-14T11:40:10Z",
+   "duration_seconds": 94,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 320033,
+    "likes": null,
+    "comments": 13,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "7RtDZTG-PBk",
+   "url": "https://www.youtube.com/shorts/7RtDZTG-PBk",
+   "title": "₹2 జీతం పెంచలేదని ఉద్యోగం వదిలేశాడు! | Bell Pins Success Story Telugu #shorts",
+   "creator_name": "Info Beast in Telugu",
+   "creator_id": "UCftFo04r4l7qm7hKQnu8Q9A",
+   "creator_followers": 22800,
+   "published_at": "2026-12-05T00:30:19Z",
+   "duration_seconds": 135,
+   "category": "27",
+   "language": "te",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 214818,
+    "likes": null,
+    "comments": 18,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "3xDXTmPRcQs",
+   "url": "https://www.youtube.com/shorts/3xDXTmPRcQs",
+   "title": "From Selling Biryani to Building a ₹300 Crore Empire! 😱🔥 #SuccessStory #BusinessStory #shorts",
+   "creator_name": "Raj Hidden History",
+   "creator_id": "UCwNwG9EGCtD69L-ctE4g0pw",
+   "creator_followers": 1850,
+   "published_at": "2026-12-08T14:06:49Z",
+   "duration_seconds": 59,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 195051,
+    "likes": null,
+    "comments": 2,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "fraBbO38KEs",
+   "url": "https://www.youtube.com/shorts/fraBbO38KEs",
+   "title": "Balaji Wafers की सफलता की कहानी | कैसे  बनी करोड़ों की कंपनी? | Balaji Success Story",
+   "creator_name": "Biz decoding",
+   "creator_id": "UCUiwCul5F6-5oZytEpVuSOQ",
+   "creator_followers": 819,
+   "published_at": "2026-12-04T06:56:40Z",
+   "duration_seconds": 169,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 148102,
+    "likes": 2614,
+    "comments": 18,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "6g3qhe_RbsI",
+   "url": "https://www.youtube.com/shorts/6g3qhe_RbsI",
+   "title": "साइकिल पर अगरबत्ती बेचने वाला बना 1700 करोड़ का मालिक! 😱 #Shorts।",
+   "creator_name": "Duniya ke raaj..S ",
+   "creator_id": "UCOruZAuXp1MUQmMpMRSFERw",
+   "creator_followers": 2300,
+   "published_at": "2026-12-07T01:43:14Z",
+   "duration_seconds": 75,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 134380,
+    "likes": 1283,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "TxH0Tlb5AFk",
+   "url": "https://www.youtube.com/shorts/TxH0Tlb5AFk",
+   "title": "₹3 किलो का डिटर्जेंट, साइकिल से बना निरमा साम्राज्य | कर्सनभाई पटेल की कहानी",
+   "creator_name": "lets simplify ",
+   "creator_id": "UCe9lgoRwLt0klLDysOLfyHQ",
+   "creator_followers": 8780,
+   "published_at": "2026-12-04T14:00:19Z",
+   "duration_seconds": 132,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 125911,
+    "likes": 1347,
+    "comments": 2,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "NLgyrbZHG38",
+   "url": "https://www.youtube.com/shorts/NLgyrbZHG38",
+   "title": "Madad Aur Mehnat Ka Kamaal ❤️| Phir Jo Hua🥹 #hearttouchingstory #shorts #viral #garib #story #video",
+   "creator_name": "Sarah Creates ",
+   "creator_id": "UCd85UVfdXTrMJO8fU1ZbIHw",
+   "creator_followers": 152000,
+   "published_at": "2026-12-05T15:15:01Z",
+   "duration_seconds": 180,
+   "category": "24",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 91378,
+    "likes": null,
+    "comments": 7,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "PuBRcZSpsq0",
+   "url": "https://www.youtube.com/shorts/PuBRcZSpsq0",
+   "title": "Job vs Business:The Truth Nobody Tells You#JobVsBusiness #Business #Motivation #Shorts #SuccessStory",
+   "creator_name": "Techsci 60",
+   "creator_id": "UC6A1nGPWdhH5N_Bc-yb8qXw",
+   "creator_followers": 125,
+   "published_at": "2026-12-09T13:49:37Z",
+   "duration_seconds": 38,
+   "category": "28",
+   "language": "ur",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 107988,
+    "likes": 1004,
+    "comments": 6,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "_STCjsNIVVg",
+   "url": "https://www.youtube.com/shorts/_STCjsNIVVg",
+   "title": "The Maid's Daughter Became a Crorepati Businesswoman| Emotional Success Story Moral Story #shorts",
+   "creator_name": "Radha Short Hub ",
+   "creator_id": "UCRdYYNyZGNI-0HPvh8Z5ecw",
+   "creator_followers": 13500,
+   "published_at": "2026-12-04T03:30:45Z",
+   "duration_seconds": 180,
+   "category": "24",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 81095,
+    "likes": null,
+    "comments": 23,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "A1CQelNXPZk",
+   "url": "https://www.youtube.com/shorts/A1CQelNXPZk",
+   "title": "Zero से इंग्लिश बोलना शुरू करें | Learn english speaking | Spoken english Practice |english speaking",
+   "creator_name": "HARIOM SUCCESS GROUP",
+   "creator_id": "UCvz3PWJU5W_3luKmRZl1wAg",
+   "creator_followers": 5010,
+   "published_at": "2026-12-08T10:03:29Z",
+   "duration_seconds": 6,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 181428,
+    "likes": 701,
+    "comments": 1,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "LOwZ_BCYFzQ",
+   "url": "https://www.youtube.com/shorts/LOwZ_BCYFzQ",
+   "title": "गरीब लड़के ने प्याज का बिजनेस करके कमाए 30 लाख रुपये! 😱 | Onion Business Success Story",
+   "creator_name": "Gaw ka Mosam",
+   "creator_id": "UCKHwmJHoVXISSV1g_HVGq4Q",
+   "creator_followers": 754,
+   "published_at": "2026-12-07T03:17:13Z",
+   "duration_seconds": 121,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 47129,
+    "likes": null,
+    "comments": 2,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "FmUYaRaflnw",
+   "url": "https://www.youtube.com/shorts/FmUYaRaflnw",
+   "title": "10th-fail Indian behind Rolls-Royce! #indianentrepreneurship #successstory #businessstory",
+   "creator_name": "True Talks",
+   "creator_id": "UCaLCxtLT-TOkLchgdcYFv8w",
+   "creator_followers": 270000,
+   "published_at": "2026-12-09T10:46:32Z",
+   "duration_seconds": 55,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 48123,
+    "likes": 889,
+    "comments": 5,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "43zD_W7eeo0",
+   "url": "https://www.youtube.com/shorts/43zD_W7eeo0",
+   "title": "20 ट्रक खड़े करके इस ढाबे वाले ने कमाए ₹1 लाख महीने! 😱 #shorts",
+   "creator_name": "Kadir Khan01",
+   "creator_id": "UCsFmz7Cg3C2hRS58okpyauA",
+   "creator_followers": 11400,
+   "published_at": "2026-12-14T05:34:12Z",
+   "duration_seconds": 141,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 37074,
+    "likes": null,
+    "comments": 4,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "Re5DpUv2XvQ",
+   "url": "https://www.youtube.com/shorts/Re5DpUv2XvQ",
+   "title": "रहस्य की कीमत | अपनी योजनाएँ किसे बतानी चाहिए? | चाणक्य नीति : सफल जीवन के गुरुमंत्र",
+   "creator_name": "MANOJ KUMAR",
+   "creator_id": "UC4Xat2hA9szAaHUdB5Cv4tg",
+   "creator_followers": 8240,
+   "published_at": "2026-12-11T11:30:19Z",
+   "duration_seconds": 111,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 41654,
+    "likes": 1263,
+    "comments": 7,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "phtJSb5T22E",
+   "url": "https://www.youtube.com/shorts/phtJSb5T22E",
+   "title": "गरीब लड़के ने Loan पर लिया CNG रिक्शा और खड़ी कर दी लाखों की कमाई! | Business Success Story",
+   "creator_name": "Gaw ka Mosam",
+   "creator_id": "UCKHwmJHoVXISSV1g_HVGq4Q",
+   "creator_followers": 754,
+   "published_at": "2026-12-05T01:00:20Z",
+   "duration_seconds": 116,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 40000,
+    "likes": null,
+    "comments": 1,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "bRsZaYW-5_U",
+   "url": "https://www.youtube.com/shorts/bRsZaYW-5_U",
+   "title": "मनाली वाली भाभी की मोमोज की दुकान 😍 | Hindi Cartoon Kahani | #moralstories #shorts #bhabhiji",
+   "creator_name": "Sarthak Saxena",
+   "creator_id": "UCHX2vkGZC1FIh6ExRDmlDow",
+   "creator_followers": 140,
+   "published_at": "2026-12-07T13:16:49Z",
+   "duration_seconds": 121,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 32541,
+    "likes": 769,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "I-9P3Zh18KU",
+   "url": "https://www.youtube.com/shorts/I-9P3Zh18KU",
+   "title": "kabadi Wala #OpenPot",
+   "creator_name": "Open Pot 2D",
+   "creator_id": "UCml3ElTOzgmGRXLfqNmEoUg",
+   "creator_followers": 14000,
+   "published_at": "2026-12-09T04:32:05Z",
+   "duration_seconds": 76,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 24225,
+    "likes": 1378,
+    "comments": 3,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "QrK2yvmuuO0",
+   "url": "https://www.youtube.com/shorts/QrK2yvmuuO0",
+   "title": "डिग्री नहीं, हुनर चाहिए! इस समोसे वाले की कहानी बदल देगी सोच #newmotivation",
+   "creator_name": "VidInYt",
+   "creator_id": "UCX0noHTxsMbvXq2-xDwqpxw",
+   "creator_followers": 845,
+   "published_at": "2026-12-10T16:13:27Z",
+   "duration_seconds": 83,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 32109,
+    "likes": 821,
+    "comments": 6,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "3v8ph6awXis",
+   "url": "https://www.youtube.com/shorts/3v8ph6awXis",
+   "title": "माँ के सपने को बेटे ने बनाया बड़ा ब्रांड! 🔥 | Hindi Business Story | #Shorts#MasalaBusiness#AiStory",
+   "creator_name": "Safar Safalta Tak",
+   "creator_id": "UCeK-nQ1hA4iIXHss38sGJ0Q",
+   "creator_followers": 6870,
+   "published_at": "2026-12-04T04:10:19Z",
+   "duration_seconds": 179,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 30407,
+    "likes": 1037,
+    "comments": 4,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "bDkNWjHGSwU",
+   "url": "https://www.youtube.com/watch?v=bDkNWjHGSwU",
+   "title": "जिसे सब समझते थे मामूली मैकेनिक, उसी ने ठीक कर दी करोड़ों की मशीन! फिर जो हुआ, देखकर सब हैरान रह गए।",
+   "creator_name": "moralume ",
+   "creator_id": "UCzK_wZV_wEsv3BBMWCEIYxQ",
+   "creator_followers": 6040,
+   "published_at": "2026-12-07T12:05:48Z",
+   "duration_seconds": 2722,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 903777,
+    "likes": 4294,
+    "comments": 27,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "6U4Pl0iE9wg",
+   "url": "https://www.youtube.com/watch?v=6U4Pl0iE9wg",
+   "title": "Aloo ki Bus Company 🚌 | Brake Fail Ho Gaye! | Aloo Adventure | Urdu Cartoon Story",
+   "creator_name": "Toon Kahani World",
+   "creator_id": "UC02E1ksGCWKZ3E8wWswnS0g",
+   "creator_followers": 671,
+   "published_at": "2026-12-08T12:00:55Z",
+   "duration_seconds": 473,
+   "category": "1",
+   "language": "en",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 507058,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "4d56IcSJrHc",
+   "url": "https://www.youtube.com/watch?v=4d56IcSJrHc",
+   "title": "Jab Saare Raaste Band Ho Jayen To Ek Bar Is Movie Ko Jarur Dekh Lena | True Motivational Story",
+   "creator_name": "PICTURE SHAUKEENS",
+   "creator_id": "UCmREeFReZyHUMXRbA3QaDrg",
+   "creator_followers": 11000,
+   "published_at": "2026-12-03T11:15:00Z",
+   "duration_seconds": 1776,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1199213,
+    "likes": 7626,
+    "comments": 145,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "VJ8gmVEjCOU",
+   "url": "https://www.youtube.com/watch?v=VJ8gmVEjCOU",
+   "title": "The Godfather of Investing! | How Warren Buffett Built a Trillion-Dollar Empire",
+   "creator_name": "Think School",
+   "creator_id": "UCKZozRVHRYsYHGEyNKuhhdA",
+   "creator_followers": 6650000,
+   "published_at": "2026-12-05T03:30:26Z",
+   "duration_seconds": 1275,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 983432,
+    "likes": 13863,
+    "comments": 247,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "a4Vt-WRP8AE",
+   "url": "https://www.youtube.com/watch?v=a4Vt-WRP8AE",
+   "title": "From Street Vendor to Business King 👑 | Sheru Bhai | Emotional Motivational Story | Full AI Movie",
+   "creator_name": "Rasiya Films",
+   "creator_id": "UCkJHLC4AFNIqLtBNeRfdBwg",
+   "creator_followers": 92900,
+   "published_at": "2026-12-08T14:17:22Z",
+   "duration_seconds": 1164,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 525015,
+    "likes": 2211,
+    "comments": 19,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "IHBGyDbvXLI",
+   "url": "https://www.youtube.com/watch?v=IHBGyDbvXLI",
+   "title": "गरीब आलू ने खड़ी कर दी करोड़ों की चिप्स फैक्ट्री ! Potato Chips Factory Success Story | Hindi Story",
+   "creator_name": "Dumdar Story  100k views 2 hr ago.     ",
+   "creator_id": "UCIEsZwgyk0_o0r_uCslkw8g",
+   "creator_followers": 306,
+   "published_at": "2026-12-03T11:47:17Z",
+   "duration_seconds": 837,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 364012,
+    "likes": null,
+    "comments": 13,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "SEzTumpl_Xo",
+   "url": "https://www.youtube.com/watch?v=SEzTumpl_Xo",
+   "title": "करोड़ों की कार कंपनी का मालिक बना आलू और टमाटर 🚗 | बैंगन की साजिश का हुआ अंत | Hindi Cartoon Story",
+   "creator_name": "Sabzi Story Factory",
+   "creator_id": "UCVC3Mf38-j5HNQa1KwOiIPw",
+   "creator_followers": 774,
+   "published_at": "2026-12-06T04:50:12Z",
+   "duration_seconds": 642,
+   "category": "1",
+   "language": "en-IN",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 203102,
+    "likes": 665,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "QCqObOwOsME",
+   "url": "https://www.youtube.com/watch?v=QCqObOwOsME",
+   "title": "गरीब आलू ने शुरू किया Food Business, फिर बना लाखों का मालिक! | Business Story Hindi",
+   "creator_name": "CropHead Tales",
+   "creator_id": "UCa7l0u0Zq9DwGeQKTWVoPfw",
+   "creator_followers": 2870,
+   "published_at": "2026-12-08T11:28:28Z",
+   "duration_seconds": 901,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 132598,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "L2zu3kwHCuA",
+   "url": "https://www.youtube.com/watch?v=L2zu3kwHCuA",
+   "title": "गरीब आलू ने बना दी अपनी SUV कंपनी 😱 | ₹2 लाख से शुरू किया Giri Motors का बिजनेस | Hindi Story",
+   "creator_name": "CropHead Tales",
+   "creator_id": "UCa7l0u0Zq9DwGeQKTWVoPfw",
+   "creator_followers": 2870,
+   "published_at": "2026-12-10T11:28:45Z",
+   "duration_seconds": 581,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 87558,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "SiI7zkdANug",
+   "url": "https://www.youtube.com/watch?v=SiI7zkdANug",
+   "title": "7 साल बाद DM लौटी पति और बच्चा को जूता पालिश करता देख कर जो किया, देखकर होश उड़ गया ",
+   "creator_name": "Story of humanity",
+   "creator_id": "UCHIeBEejokIkExqUtNF6Z4Q",
+   "creator_followers": 1810,
+   "published_at": "2026-12-06T04:21:52Z",
+   "duration_seconds": 1617,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 72627,
+    "likes": 222,
+    "comments": 4,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "DDYtwPr-daM",
+   "url": "https://www.youtube.com/shorts/DDYtwPr-daM",
+   "title": "2 Saal ZERO Sales Se 50 Orders Daily! 😳 | Real Business Story #shorts",
+   "creator_name": "Unkahi Truth",
+   "creator_id": "UCznkFDzMZS5_M3U9jlb8Uog",
+   "creator_followers": 58400,
+   "published_at": "2026-12-10T13:30:01Z",
+   "duration_seconds": 118,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 16355,
+    "likes": null,
+    "comments": 3,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "BvP3ZmNkWEc",
+   "url": "https://www.youtube.com/shorts/BvP3ZmNkWEc",
+   "title": "Anil Agarwal Story: 9 Business Fail, Phir Vedanta Kaise Bana? | Vedanta Ki Kahani 🏭",
+   "creator_name": "Dilip | Business Breakdown Hindi",
+   "creator_id": "UCJW53u0ZP5lLIYg4zMtzenA",
+   "creator_followers": 2830,
+   "published_at": "2026-12-09T13:59:29Z",
+   "duration_seconds": 71,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 6905,
+    "likes": 301,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "RsCHS7zj3uE",
+   "url": "https://www.youtube.com/shorts/RsCHS7zj3uE",
+   "title": "Nike Ki Deal Fail Hui… Aur Bana Sparx 🔥 #shorts #business",
+   "creator_name": "BizCraze",
+   "creator_id": "UCeyQBh8nbVQwUM_hq9AKhdg",
+   "creator_followers": 827,
+   "published_at": "2026-12-12T13:00:27Z",
+   "duration_seconds": 127,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 4864,
+    "likes": null,
+    "comments": 6,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "4rw0Bs90xpk",
+   "url": "https://www.youtube.com/shorts/4rw0Bs90xpk",
+   "title": "Ford Mocked Ratan Tata.Then Tata Bought Ford's Factory!",
+   "creator_name": "The Next Hour",
+   "creator_id": "UCSEVab6wk1IDr4nG6CL6USA",
+   "creator_followers": 265,
+   "published_at": "2026-12-05T12:32:09Z",
+   "duration_seconds": 80,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 2628,
+    "likes": null,
+    "comments": 2,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "wLONv0wNVQs",
+   "url": "https://www.youtube.com/shorts/wLONv0wNVQs",
+   "title": "😱 | Nokia Failure Story #Shorts",
+   "creator_name": "DeepSignal",
+   "creator_id": "UCSs6qtpPJz11O7dqUrmtLUw",
+   "creator_followers": 40,
+   "published_at": "2026-12-10T15:09:20Z",
+   "duration_seconds": 68,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1234,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "EKGp_xk9ydA",
+   "url": "https://www.youtube.com/shorts/EKGp_xk9ydA",
+   "title": "मेरी दुकान तीसरी बार बंद हुई है! | एक दुकानदार से Founder तक | Hindi Short Film #Shorts",
+   "creator_name": "zuppytoon",
+   "creator_id": "UCV0SM7MoRelS5WGZKmvWQaA",
+   "creator_followers": 6000,
+   "published_at": "2026-12-08T03:00:03Z",
+   "duration_seconds": 85,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1372,
+    "likes": null,
+    "comments": 3,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "Od1Sho0Gl_w",
+   "url": "https://www.youtube.com/shorts/Od1Sho0Gl_w",
+   "title": "90% Log Nakaam Kyun Hote Hain? | Har Chamakti Cheez Ke Peeche Mat Bhagein",
+   "creator_name": "The Sajjad Perspective",
+   "creator_id": "UCPZ1znPCb3sEIpucglEwS8w",
+   "creator_followers": 899,
+   "published_at": "2026-12-14T17:12:32Z",
+   "duration_seconds": 78,
+   "category": "25",
+   "language": "ur",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1376,
+    "likes": 40,
+    "comments": 1,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "Ix87s-wfOMY",
+   "url": "https://www.youtube.com/shorts/Ix87s-wfOMY",
+   "title": "Same Street, Same Business… But Only ONE Became Successful! 😱 | 2D Business Story #shorts",
+   "creator_name": "Street Wale bhaiya",
+   "creator_id": "UCmvY57UiSOk3BInyCQxaANQ",
+   "creator_followers": 9,
+   "published_at": "2026-12-13T05:09:03Z",
+   "duration_seconds": 41,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1241,
+    "likes": 22,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "_REB7HIEVmU",
+   "url": "https://www.youtube.com/shorts/_REB7HIEVmU",
+   "title": "Chhoti Dukaan Wale Ne Aisa Kya Kiya Ki Big Mart Fail Ho Gaya?😱#hindikahani#moralstory#businessstory",
+   "creator_name": "Pidilite animation ",
+   "creator_id": "UCN-NL4HyAWPWs7nLN0xbp5g",
+   "creator_followers": 109,
+   "published_at": "2026-12-09T12:45:32Z",
+   "duration_seconds": 89,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1251,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "mkpfIBRZLDk",
+   "url": "https://www.youtube.com/shorts/mkpfIBRZLDk",
+   "title": "6th Class Fail Se 2000 Crore Ki Company! 🤯 | iD Fresh Story",
+   "creator_name": "𝐒𝐭𝐚𝐫𝐭𝐮𝐩 𝐈𝐧𝐝𝐢𝐚 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬",
+   "creator_id": "UCV7e8UizQS4YF7kLB83Vqnw",
+   "creator_followers": 805,
+   "published_at": "2026-12-16T11:30:14Z",
+   "duration_seconds": 75,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1363,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "X5qYE0OO7SM",
+   "url": "https://www.youtube.com/shorts/X5qYE0OO7SM",
+   "title": "9वीं Fail से ₹7.4 Trillion Empire 😱 | Dhirubhai Ambani Success Story",
+   "creator_name": "WorldVyu Shorts",
+   "creator_id": "UCxjnERrMl62ZMeBG6I3EO6w",
+   "creator_followers": 3240,
+   "published_at": "2026-12-08T14:30:22Z",
+   "duration_seconds": 61,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 431,
+    "likes": null,
+    "comments": null,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)",
+     "comments": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "s93NUxmjbO4",
+   "url": "https://www.youtube.com/shorts/s93NUxmjbO4",
+   "title": "Padhai ke liya Loan 😔",
+   "creator_name": "Brand Frames",
+   "creator_id": "UCOOJM5Ov16v3W-K12uwwwOg",
+   "creator_followers": 5,
+   "published_at": "2026-12-15T11:41:28Z",
+   "duration_seconds": 55,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1365,
+    "likes": null,
+    "comments": 4,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "braZy2nj0Qk",
+   "url": "https://www.youtube.com/shorts/braZy2nj0Qk",
+   "title": "Netflix को ठुकराना पड़ा भारी! 😱 | Blockbuster की सबसे बड़ी गलती #shorts",
+   "creator_name": "Empire Files",
+   "creator_id": "UCgifRe4IFSsoJ45YbKIEC3Q",
+   "creator_followers": 106,
+   "published_at": "2026-12-11T06:00:52Z",
+   "duration_seconds": 57,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 453,
+    "likes": 8,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "3PVX-27rAHg",
+   "url": "https://www.youtube.com/shorts/3PVX-27rAHg",
+   "title": "Jet Airways की बर्बादी के पीछे की असली कहानी #JetAirways #JetAirwaysStory #BusinessDocumentary",
+   "creator_name": "HIMANSHU EXPLAIN",
+   "creator_id": "UC2kRvYK-E6IZXrqy0DHDX4A",
+   "creator_followers": 45,
+   "published_at": "2026-12-10T04:22:09Z",
+   "duration_seconds": 110,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 208,
+    "likes": 15,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "XDSklz7WzvI",
+   "url": "https://www.youtube.com/shorts/XDSklz7WzvI",
+   "title": "100 DAYS. 100K Subscribers 🚀Starting from zero,Failures. Money. Business. Lessons.Will I reach 100K",
+   "creator_name": "Mohd Sajid Official",
+   "creator_id": "UC159FioGFAXpmSxt6jFDrpQ",
+   "creator_followers": 54,
+   "published_at": "2026-12-09T12:45:07Z",
+   "duration_seconds": 19,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 499,
+    "likes": 9,
+    "comments": 8,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "rBK0g-I2qEU",
+   "url": "https://www.youtube.com/shorts/rBK0g-I2qEU",
+   "title": "90 Minute Fail Hua… Toh 10 Minute Kar Diya! 🛵 Blinkit Ki Kahani",
+   "creator_name": "Get Rich",
+   "creator_id": "UCSTc9C_v8rhl1m3iqNpuqKQ",
+   "creator_followers": 10,
+   "published_at": "2026-12-09T12:31:23Z",
+   "duration_seconds": 64,
+   "category": "22",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 228,
+    "likes": 5,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "n4hBth_TXu0",
+   "url": "https://www.youtube.com/watch?v=n4hBth_TXu0",
+   "title": "आसमान का बादशाह... कैसे डूब गया? | Kingfisher Airlines |vijay Mallya Documentary #2danimation ",
+   "creator_name": "KKRAO03 Auto Reviews",
+   "creator_id": "UC-bMOg7p1jVpXCpyCLHrM4Q",
+   "creator_followers": 2180,
+   "published_at": "2026-12-10T07:54:33Z",
+   "duration_seconds": 233,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 65,
+    "likes": 4,
+    "comments": 5,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "R3crKuYQhQI",
+   "url": "https://www.youtube.com/shorts/R3crKuYQhQI",
+   "title": "MBA Degree Fail! Rs. 10 Samosa Wale Ka Asli Business Secret 💡🔥",
+   "creator_name": "Story_Vibe_Motion",
+   "creator_id": "UC_qk8jn4BPt6N7nMmc2K5iQ",
+   "creator_followers": 15,
+   "published_at": "2026-12-04T08:54:23Z",
+   "duration_seconds": 55,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 169,
+    "likes": 0,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "IgKcoRQ7y3g",
+   "url": "https://www.youtube.com/shorts/IgKcoRQ7y3g",
+   "title": "6th Class Fail Ladke Ne Banayi ₹870 Crore Ki Company! 🤯 | iD Fresh Food Story #shorts",
+   "creator_name": "ProfitPe",
+   "creator_id": "UCAogwgHyWt0oRmIubEeB7Bw",
+   "creator_followers": 3000,
+   "published_at": "2026-12-11T13:30:06Z",
+   "duration_seconds": 88,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 56,
+    "likes": 0,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "1H4l3mxRVC0",
+   "url": "https://www.youtube.com/shorts/1H4l3mxRVC0",
+   "title": "Bank Ne Kaha \"Tumhara Business KACHRA Hai\"… Aaj ₹50 Crore 🔥",
+   "creator_name": "KAUSHAL'S CREATION",
+   "creator_id": "UCPIlN347Gkl77M1wdWs0_zQ",
+   "creator_followers": 27,
+   "published_at": "2026-12-15T03:10:39Z",
+   "duration_seconds": 72,
+   "category": "24",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 6,
+    "likes": 0,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "VFo5E3Uod4w",
+   "url": "https://www.youtube.com/shorts/VFo5E3Uod4w",
+   "title": "Lijjat Papad Business Case Study: ₹80 से 45,000 Women Co-Owners की Inspiring Story | Hindi",
+   "creator_name": "Rohit Jha",
+   "creator_id": "UCWmjljzj4gFiGMewiDPmlyA",
+   "creator_followers": 39,
+   "published_at": "2026-12-14T13:20:41Z",
+   "duration_seconds": 49,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 94,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "esLZ6i3QFps",
+   "url": "https://www.youtube.com/shorts/esLZ6i3QFps",
+   "title": "Bank Ne Kaha \"Tumhara Business KACHRA Hai\"… Aaj ₹50 Crore 🔥",
+   "creator_name": "KAUSHAL'S CREATION",
+   "creator_id": "UCPIlN347Gkl77M1wdWs0_zQ",
+   "creator_followers": 27,
+   "published_at": "2026-12-15T03:13:11Z",
+   "duration_seconds": 72,
+   "category": "24",
+   "language": "en",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 14,
+    "likes": 2,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "qmIRFGAcjFA",
+   "url": "https://www.youtube.com/shorts/qmIRFGAcjFA",
+   "title": "Krishna Balram Comedy 😂 Butter Business Fail! | Hindi Cartoon #shorts",
+   "creator_name": "हँसो मत यार",
+   "creator_id": "UCNj3OddG-hbfCGGibDzeprA",
+   "creator_followers": 29,
+   "published_at": "2026-12-17T02:52:28Z",
+   "duration_seconds": 45,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 467,
+    "likes": 6,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube_shorts",
+   "external_id": "X83U0QJyZBc",
+   "url": "https://www.youtube.com/shorts/X83U0QJyZBc",
+   "title": "जो गोंद फेल हुआ, वही बना करोड़ों का Post-it! 😱 #shorts #vairalshort",
+   "creator_name": "Mr Ram facts ",
+   "creator_id": "UCq2elqAPFwumaFln5kBi7PQ",
+   "creator_followers": 2,
+   "published_at": "2026-12-17T02:00:35Z",
+   "duration_seconds": 52,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:shorts",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 0,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "jrb8kR-Uw7c",
+   "url": "https://www.youtube.com/watch?v=jrb8kR-Uw7c",
+   "title": "The Business Lessons I Learned From Scaling Major Startups | Varun Jha | FO598 Raj Shamani",
+   "creator_name": "Raj Shamani",
+   "creator_id": "UCzwCEE_PchiBULMnAJqhGVg",
+   "creator_followers": 23600000,
+   "published_at": "2026-12-08T15:39:28Z",
+   "duration_seconds": 8757,
+   "category": "22",
+   "language": "en-US",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1510409,
+    "likes": 4480,
+    "comments": 289,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "r0dXMd8bbyI",
+   "url": "https://www.youtube.com/watch?v=r0dXMd8bbyI",
+   "title": "मेट्रो बिजनेस में इतना घाटा क्यों होता है? | Underground Metro Business Story",
+   "creator_name": "CropHead Tales",
+   "creator_id": "UCa7l0u0Zq9DwGeQKTWVoPfw",
+   "creator_followers": 2870,
+   "published_at": "2026-12-05T11:29:27Z",
+   "duration_seconds": 921,
+   "category": "1",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 68032,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "4uSRPTr_MTs",
+   "url": "https://www.youtube.com/watch?v=4uSRPTr_MTs",
+   "title": "Nokia का Business क्यों बिका? AI के दौर में 2G Phone क्यों? | Nokia 2360 Flip | Nokia Rise and Fall",
+   "creator_name": "Decode This",
+   "creator_id": "UCfBro2637EpIgKk39GxfljQ",
+   "creator_followers": 247,
+   "published_at": "2026-12-11T09:32:58Z",
+   "duration_seconds": 806,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1088,
+    "likes": 11,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "j9Q3HzmySX8",
+   "url": "https://www.youtube.com/watch?v=j9Q3HzmySX8",
+   "title": "3 Lazy Friends Failed… But One Honest Friend Became a Millionaire! 😱 | Hindi Story",
+   "creator_name": "Rofik Ahmed12",
+   "creator_id": "UCMPo0CtStDdiVVcwNaQ-4Bg",
+   "creator_followers": 1590,
+   "published_at": "2026-12-08T08:45:03Z",
+   "duration_seconds": 624,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 94,
+    "likes": 3,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "Gn24m65HBwg",
+   "url": "https://www.youtube.com/watch?v=Gn24m65HBwg",
+   "title": "इतना सस्ता खाना बेचकर भी ढाबे वाले कैसे कमाते हैं लाखों? 😱 | Full Business Math",
+   "creator_name": "PaiseBuz",
+   "creator_id": "UCdindkrLzaeQVMMbOdHTdUA",
+   "creator_followers": 5,
+   "published_at": "2026-12-14T05:35:09Z",
+   "duration_seconds": 683,
+   "category": "27",
+   "language": "en",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 1825,
+    "likes": null,
+    "comments": 0,
+    "unavailable": {
+     "likes": "not returned by API (hidden or disabled)"
+    }
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "wL5322K2E1Y",
+   "url": "https://www.youtube.com/watch?v=wL5322K2E1Y",
+   "title": "हर बार Fail होने वाला लड़का परिवार के लिए कैसे बदल गया? 🥺 | Emotional Hindi 2D Animation Story",
+   "creator_name": "Pride Story",
+   "creator_id": "UClEH72C0LCg_RXIADT638Jw",
+   "creator_followers": 10,
+   "published_at": "2026-12-16T02:30:07Z",
+   "duration_seconds": 241,
+   "category": "24",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 41,
+    "likes": 1,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "IpVhGqg1So4",
+   "url": "https://www.youtube.com/watch?v=IpVhGqg1So4",
+   "title": "Success Story of 12th Fail IPS | MOTIVATIONAL STORY | HINDI KAHANIYAN | SUCCESS STORIES ",
+   "creator_name": "Success Stories Fm",
+   "creator_id": "UCLec4wBoTRipE4c7Crlcvrg",
+   "creator_followers": 2610,
+   "published_at": "2026-12-12T13:23:19Z",
+   "duration_seconds": 437,
+   "category": "22",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 40,
+    "likes": 4,
+    "comments": 0,
+    "unavailable": {}
+   }
+  },
+  {
+   "platform": "youtube",
+   "external_id": "ckWkDDhaaWs",
+   "url": "https://www.youtube.com/watch?v=ckWkDDhaaWs",
+   "title": "Sandeep Maheshwari: फेलियर से सफलता तक का असली सफर",
+   "creator_name": "nawara insaan",
+   "creator_id": "UCufvQph538E43mYjbfIwsVA",
+   "creator_followers": 3980,
+   "published_at": "2026-12-05T11:45:38Z",
+   "duration_seconds": 325,
+   "category": "27",
+   "language": "hi",
+   "discovered_via": "youtube_search:all",
+   "snapshot": {
+    "fetched_at": "2026-12-17T06:15:32.481349+00:00",
+    "source": "youtube_data_api",
+    "views": 121,
+    "likes": 0,
+    "comments": 0,
+    "unavailable": {}
+   }
+  }
+ ],
+ "errors": [],
+ "complete": true
+}
