@@ -3543,5 +3543,1487 @@
   }
  ],
  "errors": [],
- "complete": true
+ "complete": true,
+ "snapshots": [
+  {
+   "external_id": "OZsEX6C9djo",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 9231069,
+   "likes": 53153,
+   "comments": 626,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Qv9jUuDRHMA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1705937,
+   "likes": 33271,
+   "comments": 758,
+   "unavailable": {}
+  },
+  {
+   "external_id": "5Agi8VC6Ahg",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 4363170,
+   "likes": 5274,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "3ZiIDp7GfUE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 4127961,
+   "likes": 111317,
+   "comments": 11867,
+   "unavailable": {}
+  },
+  {
+   "external_id": "qKGCxBLO3FU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1850210,
+   "likes": 10128,
+   "comments": 544,
+   "unavailable": {}
+  },
+  {
+   "external_id": "B6X7UEjj5Xo",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1175890,
+   "likes": null,
+   "comments": 69,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "yP5K5CTE-Qk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 650647,
+   "likes": 40636,
+   "comments": 3610,
+   "unavailable": {}
+  },
+  {
+   "external_id": "TzrpHm9qsTM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 544162,
+   "likes": 2801,
+   "comments": 27,
+   "unavailable": {}
+  },
+  {
+   "external_id": "0LODdKKqCj8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 2176916,
+   "likes": 3244,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "zreqJOmpjEU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1743840,
+   "likes": 66832,
+   "comments": 6296,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Bj-s4G1bgDw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 4828209,
+   "likes": 10906,
+   "comments": 194,
+   "unavailable": {}
+  },
+  {
+   "external_id": "iOppoM7iM_o",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 737975,
+   "likes": 2050,
+   "comments": 33,
+   "unavailable": {}
+  },
+  {
+   "external_id": "K9INHcJopzs",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 304282,
+   "likes": 345,
+   "comments": 3,
+   "unavailable": {}
+  },
+  {
+   "external_id": "vwyPoNchE5s",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 5784865,
+   "likes": 25974,
+   "comments": 1100,
+   "unavailable": {}
+  },
+  {
+   "external_id": "8iTmD6WoTdg",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1034979,
+   "likes": 11123,
+   "comments": 685,
+   "unavailable": {}
+  },
+  {
+   "external_id": "7klpDMuJxig",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 7476919,
+   "likes": 133804,
+   "comments": 5351,
+   "unavailable": {}
+  },
+  {
+   "external_id": "UNwof2hIzrw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 511896,
+   "likes": 1742,
+   "comments": null,
+   "unavailable": {
+    "comments": "not returned"
+   }
+  },
+  {
+   "external_id": "zyUUFLKfJXY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 646472,
+   "likes": 8127,
+   "comments": 4532,
+   "unavailable": {}
+  },
+  {
+   "external_id": "wmnMdCvzr2U",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 444591,
+   "likes": 3276,
+   "comments": 44,
+   "unavailable": {}
+  },
+  {
+   "external_id": "EZvdTcak4ts",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1845742,
+   "likes": 16092,
+   "comments": 342,
+   "unavailable": {}
+  },
+  {
+   "external_id": "BSWN3s9GWH0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 326207,
+   "likes": 1392,
+   "comments": 17,
+   "unavailable": {}
+  },
+  {
+   "external_id": "zk1kruCMf_o",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 3040336,
+   "likes": 116995,
+   "comments": 11080,
+   "unavailable": {}
+  },
+  {
+   "external_id": "I3liy4FeGoA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 612776,
+   "likes": 5689,
+   "comments": 171,
+   "unavailable": {}
+  },
+  {
+   "external_id": "m0cZT5_yBqk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 437136,
+   "likes": 5050,
+   "comments": 953,
+   "unavailable": {}
+  },
+  {
+   "external_id": "ORIYYMR8lcM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 375977,
+   "likes": 1074,
+   "comments": 41,
+   "unavailable": {}
+  },
+  {
+   "external_id": "0S7yiApguy8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 11274003,
+   "likes": 31557,
+   "comments": 1757,
+   "unavailable": {}
+  },
+  {
+   "external_id": "cFClxDzEK-g",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1135239,
+   "likes": 52619,
+   "comments": 1410,
+   "unavailable": {}
+  },
+  {
+   "external_id": "8Y8l8c1mJUE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 465793,
+   "likes": 21120,
+   "comments": 1190,
+   "unavailable": {}
+  },
+  {
+   "external_id": "c5S7kUgsElY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 2287666,
+   "likes": 11099,
+   "comments": 254,
+   "unavailable": {}
+  },
+  {
+   "external_id": "OEv2V_UroGY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 164218,
+   "likes": 704,
+   "comments": 34,
+   "unavailable": {}
+  },
+  {
+   "external_id": "uIso_NIKeZ4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 341185,
+   "likes": 2858,
+   "comments": 119,
+   "unavailable": {}
+  },
+  {
+   "external_id": "w-LZ12jNb-w",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 863517,
+   "likes": 3582,
+   "comments": 206,
+   "unavailable": {}
+  },
+  {
+   "external_id": "7z-qzCErkWA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1089292,
+   "likes": 10901,
+   "comments": 2,
+   "unavailable": {}
+  },
+  {
+   "external_id": "WbileODD5WM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 46219,
+   "likes": 554,
+   "comments": 36,
+   "unavailable": {}
+  },
+  {
+   "external_id": "_6Qi2uoS5zg",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1258213,
+   "likes": 4634,
+   "comments": 107,
+   "unavailable": {}
+  },
+  {
+   "external_id": "FlM1yI9g53E",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1792036,
+   "likes": 4191,
+   "comments": 32,
+   "unavailable": {}
+  },
+  {
+   "external_id": "W45pVour10c",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 4490783,
+   "likes": 24166,
+   "comments": 1374,
+   "unavailable": {}
+  },
+  {
+   "external_id": "a-XmsdQr1UA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 189486,
+   "likes": 1370,
+   "comments": 32,
+   "unavailable": {}
+  },
+  {
+   "external_id": "2y7LscPy_lc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 513908,
+   "likes": 3230,
+   "comments": 364,
+   "unavailable": {}
+  },
+  {
+   "external_id": "NvSoTQd84fs",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 2559424,
+   "likes": 38694,
+   "comments": 2523,
+   "unavailable": {}
+  },
+  {
+   "external_id": "zE9yQVobnp4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 10057285,
+   "likes": 68485,
+   "comments": 2730,
+   "unavailable": {}
+  },
+  {
+   "external_id": "9f3VgMP93Lc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 596651,
+   "likes": 5445,
+   "comments": 257,
+   "unavailable": {}
+  },
+  {
+   "external_id": "dAXHtY9rfaY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 40433,
+   "likes": 405,
+   "comments": 19,
+   "unavailable": {}
+  },
+  {
+   "external_id": "ZAq7g6YjI6w",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 6358392,
+   "likes": 236758,
+   "comments": 8185,
+   "unavailable": {}
+  },
+  {
+   "external_id": "MOUYtojDa0w",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 857833,
+   "likes": 20779,
+   "comments": 34,
+   "unavailable": {}
+  },
+  {
+   "external_id": "jVkEX4OVSG0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 699719,
+   "likes": 1244,
+   "comments": 20,
+   "unavailable": {}
+  },
+  {
+   "external_id": "D2UYJ4jl4jI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1055037,
+   "likes": 7718,
+   "comments": 286,
+   "unavailable": {}
+  },
+  {
+   "external_id": "oM4L1nCU7xI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 2733201,
+   "likes": 3610,
+   "comments": 1,
+   "unavailable": {}
+  },
+  {
+   "external_id": "jM-kwoBQ6-c",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 96466,
+   "likes": 296,
+   "comments": 3,
+   "unavailable": {}
+  },
+  {
+   "external_id": "5C9dSLx5_90",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 198097,
+   "likes": 1046,
+   "comments": 6,
+   "unavailable": {}
+  },
+  {
+   "external_id": "7mQHbdLHUpU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1352770,
+   "likes": 17490,
+   "comments": 12,
+   "unavailable": {}
+  },
+  {
+   "external_id": "jjDYm1Yt-eE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 461017,
+   "likes": 7953,
+   "comments": 48,
+   "unavailable": {}
+  },
+  {
+   "external_id": "XJE0i46JeoI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 287432,
+   "likes": 8523,
+   "comments": 37,
+   "unavailable": {}
+  },
+  {
+   "external_id": "7o7cgMrpqSk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 163736,
+   "likes": 2024,
+   "comments": 4,
+   "unavailable": {}
+  },
+  {
+   "external_id": "oZdv-i6NH2c",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 138355,
+   "likes": null,
+   "comments": 6,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "3CV_RsRSF10",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 98415,
+   "likes": 2799,
+   "comments": 30,
+   "unavailable": {}
+  },
+  {
+   "external_id": "UJJZbf7r1Kg",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 89035,
+   "likes": 936,
+   "comments": 4,
+   "unavailable": {}
+  },
+  {
+   "external_id": "aCBBDg87q-E",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 80658,
+   "likes": 1329,
+   "comments": 5,
+   "unavailable": {}
+  },
+  {
+   "external_id": "R-AoYjwNzvA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 161097,
+   "likes": null,
+   "comments": 21,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "bJaPSktQu4o",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 64274,
+   "likes": null,
+   "comments": 363,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "i97Jqn8lvvo",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 52310,
+   "likes": 1440,
+   "comments": 6,
+   "unavailable": {}
+  },
+  {
+   "external_id": "5lLE_GlVEQM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 38808,
+   "likes": 1999,
+   "comments": 14,
+   "unavailable": {}
+  },
+  {
+   "external_id": "gC8x7w5HUWU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 50792,
+   "likes": null,
+   "comments": 13,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "v3MabsjNIQM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 41207,
+   "likes": 658,
+   "comments": 1,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Ny3ftKHF5rI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 47690,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "KcEMOuA04Ns",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 39535,
+   "likes": null,
+   "comments": 2,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "Fm9ccMCe9rs",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 34611,
+   "likes": 1212,
+   "comments": 6,
+   "unavailable": {}
+  },
+  {
+   "external_id": "mUptpY0-YSI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 30542,
+   "likes": 1031,
+   "comments": 8,
+   "unavailable": {}
+  },
+  {
+   "external_id": "NYZN1cFdWyU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 36691,
+   "likes": null,
+   "comments": 6,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "hhA1bFfwlR8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 26972,
+   "likes": 1303,
+   "comments": 8,
+   "unavailable": {}
+  },
+  {
+   "external_id": "6DDZgG-Gv9s",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 37391,
+   "likes": null,
+   "comments": 2,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "0cYTRUhIEIE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 23148,
+   "likes": null,
+   "comments": 12,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "60YnwVwQW5A",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 26098,
+   "likes": 1048,
+   "comments": 6,
+   "unavailable": {}
+  },
+  {
+   "external_id": "7U84_uSxwU4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 22989,
+   "likes": 799,
+   "comments": 5,
+   "unavailable": {}
+  },
+  {
+   "external_id": "PMjbIU30E6w",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 107,
+   "likes": 3,
+   "comments": 1,
+   "unavailable": {}
+  },
+  {
+   "external_id": "EPPkYaDoD_k",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1998848,
+   "likes": 4626,
+   "comments": 141,
+   "unavailable": {}
+  },
+  {
+   "external_id": "WasvzagPL18",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1601367,
+   "likes": 3849,
+   "comments": 401,
+   "unavailable": {}
+  },
+  {
+   "external_id": "GrQjry7bRdw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 986468,
+   "likes": 2566,
+   "comments": 60,
+   "unavailable": {}
+  },
+  {
+   "external_id": "XhunCKYAdR8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 998186,
+   "likes": 2443,
+   "comments": 280,
+   "unavailable": {}
+  },
+  {
+   "external_id": "rfHSN60KsjU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 382920,
+   "likes": 5799,
+   "comments": 94,
+   "unavailable": {}
+  },
+  {
+   "external_id": "bkfQT7Z92ic",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 771398,
+   "likes": 2089,
+   "comments": 31,
+   "unavailable": {}
+  },
+  {
+   "external_id": "sYcZKvD3ZZo",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 715309,
+   "likes": 1601,
+   "comments": 116,
+   "unavailable": {}
+  },
+  {
+   "external_id": "o3nCzBEqWjI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 496505,
+   "likes": 4080,
+   "comments": 174,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Wu4D43HpRco",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 370538,
+   "likes": 5356,
+   "comments": 292,
+   "unavailable": {}
+  },
+  {
+   "external_id": "y_nJ0iXIfW8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 417200,
+   "likes": 2405,
+   "comments": 166,
+   "unavailable": {}
+  },
+  {
+   "external_id": "wvO0E8XIbGk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 309111,
+   "likes": 4301,
+   "comments": 267,
+   "unavailable": {}
+  },
+  {
+   "external_id": "ffemRUImPUQ",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 416286,
+   "likes": 1251,
+   "comments": 69,
+   "unavailable": {}
+  },
+  {
+   "external_id": "GwkHjJss5GA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 270325,
+   "likes": 1483,
+   "comments": 69,
+   "unavailable": {}
+  },
+  {
+   "external_id": "WHKiMS3Toqw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 296188,
+   "likes": 1100,
+   "comments": 185,
+   "unavailable": {}
+  },
+  {
+   "external_id": "RZbhAkRoh1U",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 227782,
+   "likes": 682,
+   "comments": 27,
+   "unavailable": {}
+  },
+  {
+   "external_id": "24P244dFFF4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 267057,
+   "likes": 580,
+   "comments": 17,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Bn3syDmxMA4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 189486,
+   "likes": 1034,
+   "comments": 43,
+   "unavailable": {}
+  },
+  {
+   "external_id": "P8Kxc3qAf1E",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 102736,
+   "likes": 1443,
+   "comments": 72,
+   "unavailable": {}
+  },
+  {
+   "external_id": "1h8pgOjMYDM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1634848,
+   "likes": null,
+   "comments": 28,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "-DcCvHXwBgA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1228692,
+   "likes": 33563,
+   "comments": 69,
+   "unavailable": {}
+  },
+  {
+   "external_id": "FqAtUbTLSRk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 819256,
+   "likes": 19917,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "ReqlwJwo-Ys",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 433642,
+   "likes": null,
+   "comments": 19,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "LGADIjGZbBk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 417802,
+   "likes": null,
+   "comments": 4,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "YMyiM4k6OOA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 165673,
+   "likes": null,
+   "comments": 3,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "wCcJoIjLFUM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 141006,
+   "likes": 1404,
+   "comments": 10,
+   "unavailable": {}
+  },
+  {
+   "external_id": "TIRyefTvc3s",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 138310,
+   "likes": 1602,
+   "comments": 12,
+   "unavailable": {}
+  },
+  {
+   "external_id": "QwWgyy5VIYE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 125844,
+   "likes": 1780,
+   "comments": 22,
+   "unavailable": {}
+  },
+  {
+   "external_id": "kfrcfsyKuFM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 89451,
+   "likes": 1642,
+   "comments": 2,
+   "unavailable": {}
+  },
+  {
+   "external_id": "DCe77Re354k",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 90127,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "jB4LZdDx4gQ",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 102516,
+   "likes": 1499,
+   "comments": 7,
+   "unavailable": {}
+  },
+  {
+   "external_id": "AOp2dGnHKMY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 82205,
+   "likes": 1204,
+   "comments": 4,
+   "unavailable": {}
+  },
+  {
+   "external_id": "FuqO2Hs186Y",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 60753,
+   "likes": null,
+   "comments": 13,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "Aww-T1hmITY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 58692,
+   "likes": 1088,
+   "comments": 7,
+   "unavailable": {}
+  },
+  {
+   "external_id": "IrcqV76HbjY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 42997,
+   "likes": 1106,
+   "comments": 10,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Ovr1uh2pEgk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 35383,
+   "likes": 515,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Yoap3FLW090",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 35022,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "YOHKMiuN780",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 31136,
+   "likes": null,
+   "comments": 3,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "2MCieLGeWqY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 32384,
+   "likes": null,
+   "comments": 8,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "2rwCJoVXIfA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 29845,
+   "likes": null,
+   "comments": 5,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "GzhVTM1yqjc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 36870,
+   "likes": 755,
+   "comments": 5,
+   "unavailable": {}
+  },
+  {
+   "external_id": "yrKqEtcnu1c",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 34634,
+   "likes": 1088,
+   "comments": 3,
+   "unavailable": {}
+  },
+  {
+   "external_id": "c5IgTsSGgn8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 641508,
+   "likes": 2117,
+   "comments": 106,
+   "unavailable": {}
+  },
+  {
+   "external_id": "lwBRRyXOJGU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 246694,
+   "likes": 977,
+   "comments": 21,
+   "unavailable": {}
+  },
+  {
+   "external_id": "WQtrAZ6_OLY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 219460,
+   "likes": 546,
+   "comments": 33,
+   "unavailable": {}
+  },
+  {
+   "external_id": "-OOeOJxeOh4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 228755,
+   "likes": null,
+   "comments": 14,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "RfF5C70dR6Y",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 166290,
+   "likes": 643,
+   "comments": 15,
+   "unavailable": {}
+  },
+  {
+   "external_id": "DFMGJI9PQyM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 111954,
+   "likes": 592,
+   "comments": 9,
+   "unavailable": {}
+  },
+  {
+   "external_id": "dhD1I10eFjU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 173080,
+   "likes": 4036,
+   "comments": 143,
+   "unavailable": {}
+  },
+  {
+   "external_id": "-eo3B7nzFus",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 79914,
+   "likes": 280,
+   "comments": 2,
+   "unavailable": {}
+  },
+  {
+   "external_id": "bwmz1T3xUa4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 49195,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "4qRqRIN2Zoc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 74317,
+   "likes": 347,
+   "comments": 4,
+   "unavailable": {}
+  },
+  {
+   "external_id": "RsCHS7zj3uE",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 7137,
+   "likes": null,
+   "comments": 8,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "0_wepfpLPLc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 2323,
+   "likes": 60,
+   "comments": 3,
+   "unavailable": {}
+  },
+  {
+   "external_id": "mkpfIBRZLDk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1532,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "-40v6on00m0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1308,
+   "likes": 32,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "mAjbVkw6L_M",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1306,
+   "likes": 20,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "0n7YEpCEBN0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1347,
+   "likes": 19,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "daIsQ79N3JU",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1466,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "nCal4CaWAL0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 1237,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "qmIRFGAcjFA",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 768,
+   "likes": 13,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "A9cs-MrAyJ8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 668,
+   "likes": 10,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "rzU5QTmUQ4w",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 418,
+   "likes": 1,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "4KE_MuUl1NI",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 105,
+   "likes": 3,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "nw6E7LT21eQ",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 105,
+   "likes": 0,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "L_MCurt2Rj4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 20,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "l7tmLnvhmzs",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 15,
+   "likes": 2,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Gd8IPAjARNk",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 11,
+   "likes": 1,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "rA63apBpxr4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "6xtHYXTNHqw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 13,
+   "likes": 2,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Mo-VoHH76pc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 30,
+   "likes": 3,
+   "comments": 1,
+   "unavailable": {}
+  },
+  {
+   "external_id": "BSpL7e-C4g4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 30,
+   "likes": 2,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "0m83v2dFvmw",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "PgT_4ehFVLM",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 201,
+   "likes": 4,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "MpVJf6_Dd7A",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 12,
+   "likes": 1,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "fNx0XLJnOhc",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 31423,
+   "likes": 652,
+   "comments": 38,
+   "unavailable": {}
+  },
+  {
+   "external_id": "arz1EtP5Dl0",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 925,
+   "likes": 11,
+   "comments": 5,
+   "unavailable": {}
+  },
+  {
+   "external_id": "vd1frB8UoMs",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 196,
+   "likes": 23,
+   "comments": 2,
+   "unavailable": {}
+  },
+  {
+   "external_id": "eSaCBy-cJ_o",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 150,
+   "likes": null,
+   "comments": 0,
+   "unavailable": {
+    "likes": "not returned"
+   }
+  },
+  {
+   "external_id": "wL5322K2E1Y",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 56,
+   "likes": 1,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "IpVhGqg1So4",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 44,
+   "likes": 4,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "mTc9q9FMan8",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 28,
+   "likes": 0,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Y92R3nBd040",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "unavailable": {}
+  },
+  {
+   "external_id": "Wbnla-z3fvY",
+   "fetched_at": "2026-12-25T08:41:44.993931+00:00",
+   "source": "youtube_data_api",
+   "views": 107,
+   "likes": 2,
+   "comments": 0,
+   "unavailable": {}
+  }
+ ]
 }
